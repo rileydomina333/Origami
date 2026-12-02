@@ -62,7 +62,7 @@ const handler = async (m, { conn, usedPrefix = '.' }) => {
   try {
     return await conn.sendMessage(m.chat, {
       text: menuText,
-      footer: botName,
+      footer: OWNER: RILEY,
       cards
     }, { quoted: m });
   } catch (error) {
