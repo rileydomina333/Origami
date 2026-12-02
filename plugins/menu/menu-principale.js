@@ -42,19 +42,29 @@ const handler = async (m, { conn, usedPrefix = '.' }) => {
   const menuText = `⚡ *${botName}*\n*VERSIONE*: ${botVersion}\n\n🛡️ *Staff & Moderatori:* ${usedPrefix}mods\n\n📂 *Scorri il carosello e scegli una categoria.*`;
   const mediaDir = path.join(__dirname, '..', '..', 'media');
   const iconsDir = path.join(__dirname, '..', '..', 'icone');
-  const cards = MENU_SECTIONS.map(section => ({
-    ...(fs.existsSync(path.join(mediaDir, section.video))
-      ? { video: fs.readFileSync(path.join(mediaDir, section.video)) }
-      : { image: fs.readFileSync(path.join(iconsDir, section.image)) }),
-    title: section.title,
-    text: section.rows.map(({ title, command }) => `${title}\n${usedPrefix}${command}`).join('\n\n'),
-    footer: botName,
-    buttons: section.rows.map(({ title, command }) => ({
-    buttonId: `${usedPrefix}${command}`,
-    buttonText: { displayText: title },
-    type: 1
-    }))
-  }));
+
+  // 🔥 FIX: il tuo file è un .png, quindi va mandato come image, mai come video
+  const getImage = (fileName) => {
+    if (fs.existsSync(path.join(mediaDir, fileName))) return fs.readFileSync(path.join(mediaDir, fileName))
+    if (fs.existsSync(path.join(iconsDir, fileName))) return fs.readFileSync(path.join(iconsDir, fileName))
+    return null
+  }
+
+  const cards = MENU_SECTIONS.map(section => {
+    const img = getImage(section.image)
+    return {
+      ...(img ? { image: img } : {}),
+      title: section.title,
+      text: section.rows.map(({ title, command }) => `${title}\n${usedPrefix}${command}`).join('\n\n'),
+      footer: botName,
+      buttons: section.rows.map(({ title, command }) => ({
+        buttonId: `${usedPrefix}${command}`,
+        buttonText: { displayText: title },
+        type: 1
+      }))
+    }
+  });
+
   const textFallback = `${menuText}\n\n${MENU_SECTIONS.map(({ title, rows }) =>
     `📂 *${title}*\n${rows.map(({ title: rowTitle, command }) => `• ${rowTitle}: ${usedPrefix}${command}`).join('\n')}`
   ).join('\n\n')}`;
@@ -62,7 +72,7 @@ const handler = async (m, { conn, usedPrefix = '.' }) => {
   try {
     return await conn.sendMessage(m.chat, {
       text: menuText,
-      footer:botname,
+      footer: botName, // 🔥 FIX: prima era Botname -> crash
       cards
     }, { quoted: m });
   } catch (error) {
