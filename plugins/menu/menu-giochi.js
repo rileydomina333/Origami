@@ -34,7 +34,7 @@ let handler = async (m, { conn, usedPrefix: prefix }) => {
     },
     message: {
       locationMessage: {
-        name: "🎮 MENU GIOCHI 888",
+        name: "🎮 MENU GIOCHI ORIGAMI",
         jpegThumbnail: thumbBuffer
       }
     },
