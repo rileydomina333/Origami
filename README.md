@@ -40,18 +40,27 @@ Feature| Description
 
 ⚡・INSTALLATION
 
-01 — Clone the repository
+termux-setup-storage
+
+apt update
+apt upgrade
+pkg update && pkg upgrade
+
+pkg install python
+pkg install python2
+pkg install bash
+pkg install libwebp
+pkg install git -y
+pkg install nodejs -y
+pkg install ffmpeg -y
+pkg install wget
+pkg install imagemagick -y
 
 git clone https://github.com/Rileydomina333/Origami.git
 cd Origami
 
-02 — Install dependencies
-
 yarn install
 npm install
-
-03 — Start the bot
-
 npm start
 
 <details>
