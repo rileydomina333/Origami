@@ -7,8 +7,8 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const MENU_SECTIONS = [
   {
     title: 'MENU PRINCIPALE',
-    video: 'file_0000000041648210b30dd01aa465e960.png',
-    image: 'file_0000000041648210b30dd01aa465e960.png',
+    video: 'file_000000003e2c82109b8a17c453dc9f73.png',
+    image: 'file_000000003e2c82109b8a17c453dc9f73.png',
     rows: [
       { title: '⚙️ 𝐅𝐮𝐧𝐳𝐢𝐨𝐧𝐢', command: 'funzioni' },
       { title: '🛡️ 𝐌𝐨𝐝𝐞𝐫𝐚𝐭𝐨𝐫𝐢', command: 'mods' },
@@ -17,8 +17,8 @@ const MENU_SECTIONS = [
   },
   {
     title: 'GIOCHI, RPG E AUDIO',
-    video: 'file_0000000041648210b30dd01aa465e960.png',
-    image: 'file_0000000041648210b30dd01aa465e960.png',
+    video: 'file_000000003e2c82109b8a17c453dc9f73.png',
+    image: 'file_000000003e2c82109b8a17c453dc9f73.png',
     rows: [
       { title: '🎮 𝐆𝐢𝐨𝐜𝐡𝐢', command: 'giochi' },
       { title: '🎰 𝐑𝐏𝐆', command: 'rpg' },
@@ -27,8 +27,8 @@ const MENU_SECTIONS = [
   },
   {
     title: 'STATS E OWNER',
-    video: 'file_0000000041648210b30dd01aa465e960.png',
-    image: 'file_0000000041648210b30dd01aa465e960.png',
+    video: 'file_000000003e2c82109b8a17c453dc9f73.png',
+    image: 'file_000000003e2c82109b8a17c453dc9f73.png',
     rows: [
       { title: '📊 𝐒𝐭𝐚𝐭𝐬', command: 'modstats' },
       { title: '🔐 𝐎𝐰𝐧𝐞𝐫', command: 'owner' },
