@@ -61,16 +61,16 @@ for (const entry of fromFile) {
 global.owner = normalizeOwnerList(ownerData)
 
 
-global.nomepack = '𝟴𝟴𝟴 𝗕𝗢𝗧'
-global.nomebot = '𝟴𝟴𝟴 𝗕𝗢𝗧'
-global.wm = '𝟴𝟴𝟴 𝗕𝗢𝗧'
+global.nomepack = '𝗢𝗥𝗜𝗚𝗔𝗠𝗜 𝗕𝗢𝗧'
+global.nomebot = '𝗢𝗥𝗜𝗚𝗔𝗠𝗜 𝗕𝗢𝗧'
+global.wm = '𝗢𝗥𝗜𝗚𝗔𝗠𝗜 𝗕𝗢𝗧'
 global.autore = 'The punisher'
 global.dev = 'Elixir'
-global.testobot = `𝟴𝟴𝟴 𝗕𝗢𝗧`
+global.testobot = `𝗢𝗥𝗜𝗚𝗔𝗠𝗜 𝗕𝗢𝗧`
 global.versione = pkg.version
 global.errore = '⚠️ *Errore inatteso!* Usa il comando `.segnala` per avvisare gli owner.'
 
-global.repobot = 'https//wa.me/393206032199'
+global.repobot = 'https//wa.me/393793724922'
 global.canale = 'https://whatsapp.com/channel/0029VauhQviCsU9Ibrwlkb0h'
 global.gruppo = 'https://chat.whatsapp.com/KqBeKHgrc53BNdvuPTKLTL'
 
