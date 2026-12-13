@@ -9,7 +9,7 @@ let handler = async (m, { conn }) => {
       requestFrom: m.sender,
       noteMessage: {
         extendedTextMessage: {
-          text: '𝐄𝐍𝐓𝐑𝐀𝐓𝐄 𝐐𝐔𝐀 𝐌𝐄𝐑𝐃𝐄: \nhttps://chat.whatsapp.com/HduIhAGhu0UC6NPwo2CZvL'
+          text: '𝐄𝐍𝐓𝐑𝐀𝐓𝐄 𝐐𝐔𝐀 𝐌𝐄𝐑𝐃𝐄: \nhttps://chat.whatsapp.com/Gs9xNF81POtG4tvVcolOZG?s=cl&p=a&iam=2'
         }
       }
     }
