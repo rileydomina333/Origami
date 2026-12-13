@@ -1,98 +1,139 @@
-import speed from 'performance-now'
-import process from 'process'
+
+import { performance } from 'perf_hooks'
+import { existsSync } from 'fs'
 import { fetchLatestBaileysVersion } from '@whiskeysockets/baileys'
 
-const uptimeFmt = ms => {
-  const d = Math.floor(ms / 86400000)
-  const h = Math.floor(ms % 86400000 / 3600000)
-  const m = Math.floor(ms % 3600000 / 60000)
-  return `${d}g ${h}o ${m}m`
+const toMathematicalAlphanumericSymbols = number => {
+  const map = {
+    '0': '𝟎', '1': '𝟏', '2': '𝟐', '3': '𝟑',
+    '4': '𝟒', '5': '𝟓', '6': '𝟔', '7': '𝟕',
+    '8': '𝟖', '9': '𝟗', '.': '.'
+  }
+
+  return number.toString().split('').map(d => map[d] || d).join('')
+}
+
+const clockString = ms => {
+  const giorni = Math.floor(ms / 86400000)
+  const ore = Math.floor((ms % 86400000) / 3600000)
+  const minuti = Math.floor((ms % 3600000) / 60000)
+  const secondi = Math.floor((ms % 60000) / 1000)
+
+  return `${String(giorni).padStart(2, '0')}g ` +
+         `${String(ore).padStart(2, '0')}o ` +
+         `${String(minuti).padStart(2, '0')}m ` +
+         `${String(secondi).padStart(2, '0')}s`
 }
 
 const formatBytes = bytes => {
   const units = ['B', 'KB', 'MB', 'GB']
   let i = 0
+
   while (bytes >= 1024 && i < units.length - 1) {
     bytes /= 1024
     i++
   }
+
   return `${bytes.toFixed(2)} ${units[i]}`
 }
 
 let baileysCache = { value: null, at: 0 }
 const BAILEYS_TTL_MS = 6 * 60 * 60 * 1000
 
-let handler = async (m, { conn, usedPrefix }) => {
+const handler = async (m, { conn, usedPrefix }) => {
   const nomeBot = 'ORIGAMI BOT'
   const versioneBot = global.versione || 'N/D'
 
-  const nowB = Date.now()
-  if (!baileysCache.value || nowB - baileysCache.at > BAILEYS_TTL_MS) {
+  // Versione Baileys con cache
+  const now = Date.now()
+
+  if (!baileysCache.value || now - baileysCache.at > BAILEYS_TTL_MS) {
     try {
-      baileysCache.value = (await fetchLatestBaileysVersion()).version.join('.')
+      baileysCache.value = (
+        await fetchLatestBaileysVersion()
+      ).version.join('.')
+
       baileysCache.at = Date.now()
     } catch {
-      if (!baileysCache.value) baileysCache = { value: 'N/D', at: Date.now() }
-    }
-  }
-  const baileys = baileysCache.value
-
-  const start = speed()
-  try { await conn.readMessages([m.key]) } catch {}
-  const latency = (speed() - start).toFixed(2)
-
-  const text = `
-⚡ *PING ${nomeBot}*
-📡 Ping: *${latency}ms*
-⏳ Uptime: *${uptimeFmt(process.uptime() * 1000)}*
-🏷️ Versione: *${versioneBot}*
-🔧 Baileys: *v${baileys}*
-🤖 RAM Bot: *${formatBytes(process.memoryUsage().rss)}*
-`.trim()
-
-  // --- MESSAGGIO A PAGAMENTO (non eliminabile) ---
-  // Non è un pagamento vero, amount 0. Serve solo a usare il tipo
-  // "requestPaymentMessage" che WhatsApp non permette di eliminare.
-  // Visibile a tutti, nessuno deve pagare niente.
-  try {
-    const paymentMessage = {
-      requestPaymentMessage: {
-        currencyCodeIso4217: 'EUR',
-        amount1000: 0, // 0 = nessun addebito
-        requestFrom: m.sender,
-        noteMessage: {
-          extendedTextMessage: {
-            text: text,
-            contextInfo: {
-              mentionedJid: [m.sender],
-              forwardingScore: 0,
-              isForwarded: false
-            }
-          }
-        },
-        expiryTimestamp: 0
+      if (!baileysCache.value) {
+        baileysCache = {
+          value: 'N/D',
+          at: Date.now()
+        }
       }
     }
+  }
 
-    await conn.relayMessage(m.chat, paymentMessage, { messageId: m.key.id })
+  const baileys = baileysCache.value
 
-    // Bottoni separati, perché il messaggio di pagamento non supporta i bottoni
-    // Li mandiamo subito dopo come messaggio normale
+  // Calcolo ping
+  const inizio = performance.now()
+  await Promise.resolve()
+  const fine = performance.now()
+
+  const velocita = (fine - inizio).toFixed(4)
+  const attivita = clockString(process.uptime() * 1000)
+  const ram = formatBytes(process.memoryUsage().rss)
+
+  const caption = `
+╭━━〔 ├┬┴┴ 𝐎𝐑𝐈𝐆𝐀𝐌𝐈 𝐏𝐈𝐍𝐆 ┬┴┴┤ 〕━━╮
+┃
+┃  ◈ 𝗩𝗘𝗟𝗢𝗖𝗜𝗧𝗔̀ 𝗗𝗜 𝗥𝗜𝗦𝗣𝗢𝗦𝗧𝗔
+┃  └─ ${toMathematicalAlphanumericSymbols(velocita)} ms
+┃
+┃  ◈ 𝗧𝗘𝗠𝗣𝗢 𝗗𝗜 𝗔𝗧𝗧𝗜𝗩𝗜𝗧𝗔̀
+┃  └─ ${attivita}
+┃
+┃  ◈ 𝗠𝗘𝗠𝗢𝗥𝗜𝗔 𝗥𝗔𝗠
+┃  └─ ${toMathematicalAlphanumericSymbols(ram)}
+┃
+┃  ◈ 𝗩𝗘𝗥𝗦𝗜𝗢𝗡𝗘 𝗕𝗢𝗧
+┃  └─ ${versioneBot}
+┃
+┃  ◈ 𝗕𝗔𝗜𝗟𝗘𝗬𝗦
+┃  └─ v${baileys}
+┃
+┃  ◈ 𝗦𝗧𝗔𝗧𝗢 𝗗𝗘𝗟 𝗕𝗢𝗧
+┃  └─ 🟢 Online
+┃
+╰━━━━━━━━━━━━━━━━━━━━━━━╯
+`.trim()
+
+  const imgPath = './media/IMG-20261026-WA0005.jpg'
+
+  const buttons = [
+    {
+      buttonId: `${usedPrefix}ping`,
+      buttonText: { displayText: '🔄 RICALCOLA PING' },
+      type: 1
+    },
+    {
+      buttonId: `${usedPrefix}status`,
+      buttonText: { displayText: '⚙️ STATO BOT' },
+      type: 1
+    },
+    {
+      buttonId: `${usedPrefix}menu`,
+      buttonText: { displayText: '📋 MENU' },
+      type: 1
+    }
+  ]
+
+  if (existsSync(imgPath)) {
     await conn.sendMessage(m.chat, {
-      text: `Scegli un'azione per *${nomeBot}*:`,
-      footer: nomeBot,
-      buttons: [
-        { buttonId: `${usedPrefix}ping`, buttonText: { displayText: '🔄 Ricalcola' }, type: 1 },
-        { buttonId: `${usedPrefix}status`, buttonText: { displayText: '⚙️ Stato' }, type: 1 },
-        { buttonId: `${usedPrefix}menu`, buttonText: { displayText: '📋 Menu' }, type: 1 }
-      ],
+      image: { url: imgPath },
+      caption,
+      footer: '『 O R I G A M I • B O T 』',
+      buttons,
+      headerType: 4
+    }, { quoted: m })
+  } else {
+    await conn.sendMessage(m.chat, {
+      text: caption,
+      footer: '『 O R I G A M I • B O T 』',
+      buttons,
       headerType: 1
     }, { quoted: m })
-
-  } catch (e) {
-    // Fallback se la versione di Baileys non supporta il payment
-    console.log('Payment fallito, mando normale:', e)
-    await conn.sendMessage(m.chat, { text, footer: nomeBot }, { quoted: m })
   }
 }
 
