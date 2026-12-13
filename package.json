@@ -1,5 +1,5 @@
 {
-    "name":  "888-BOT",
+    "name":  "ORIGAMI-BOT",
     "version":  "1.5.0",
     "description":  "Il bot whatsapp piÃ¹ richiesto in Italia.",
     "main":  "888.js",
@@ -7,15 +7,15 @@
     "license":  "Apache-2.0",
     "author":  {
                    "name":  "888",
-                   "url":  "https://github.com/artyompennini-a11y/888-BOT"
+                   "url":  "https://github.com/Rileydomina333/Origami"
                },
-    "homepage":  "https://github.com/artyompennini-a11y/888-BOT",
+    "homepage":  "https://github.com/Rileydomina333/Origami",
     "repository":  {
                        "type":  "git",
-                       "url":  "https://github.com/artyompennini-a11y/888-BOT"
+                       "url":  "https://github.com/Rileydomina333/Origami"
                    },
     "bugs":  {
-                 "url":  "https://github.com/artyompennini-a11y/888-BOT/issues"
+                 "url":  "https://github.com/Rileydomina333/Origami"
              },
     "keywords":  [
                      "whatsapp",
