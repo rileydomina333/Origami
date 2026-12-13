@@ -1,63 +1,70 @@
-🟣 ORIGAMI BOT
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:240046,50:7B2CBF,100:C77DFF&height=220&section=header&text=ORIGAMI%20BOT&fontSize=55&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Powerful%20Moderation%20%7C%20Maximum%20Performance&descAlignY=60&descSize=15" width="100%"/><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=C77DFF&center=true&vCenter=true&width=500&lines=Fast.+Smart.+Reliable.;Next+Generation+Moderation.;Welcome+to+Origami+Bot." alt="Typing SVG"/><br/><img src="https://img.shields.io/badge/JAVASCRIPT-7B2CBF?style=for-the-badge&logo=javascript&logoColor=white"/>
+<img src="https://img.shields.io/badge/STATUS-ONLINE-9D4EDD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/OWNER-RILEY-5A189A?style=for-the-badge"/><br/><br/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/JAVASCRIPT-7B2CBF?style=for-the-badge&logo=javascript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/STATUS-ONLINE-9D4EDD?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/OWNER-RILEY-5A189A?style=for-the-badge"/>
-</p><p align="center">
-  **◈ Fast. Smart. Reliable. ◈**
-</p>---
+◈ AUTOMATION. INTELLIGENCE. CONTROL. ◈
 
-🟣 About
+</div>---
 
-Origami Bot è un bot sviluppato in JavaScript, progettato per garantire una moderazione dei gruppi rapida, efficiente e affidabile.
+🟣・ABOUT
 
-Il suo obiettivo è mantenere ordine e sicurezza, automatizzando le principali operazioni di moderazione.
+Origami Bot è un bot sviluppato in JavaScript, progettato per offrire un sistema di moderazione rapido, intelligente e affidabile.
 
-✦ Features
+Creato per semplificare la gestione delle community, automatizza le operazioni di moderazione e contribuisce a mantenere un ambiente ordinato e sicuro.
 
-- 🟣 Anti-Spam — Protezione contro lo spam.
-- 🟣 Moderation — Ban, kick e mute.
-- 🟣 Anti-Link — Blocco dei link non autorizzati.
-- 🟣 Warnings — Sistema di avvertimenti.
-- 🟣 Anti-Flood — Protezione dai messaggi ripetuti.
-- 🟣 Auto-Clean — Pulizia automatica.
-- 🟣 Fast Response — Risposte rapide.
-- 🟣 Custom Settings — Configurazioni personalizzabili.
+«More control. Less chaos. Better communities.»
 
-◈ Tech Stack
+---
 
-- JavaScript
-- Node.js
-- NPM
-- JSON
-- API della piattaforma supportata
+✦・FEATURES
 
-✦ Installation
+Feature| Description
+🛡️ Anti-Spam| Protezione contro lo spam
+🔨 Moderation| Ban, kick e mute
+🔗 Anti-Link| Blocco dei link non autorizzati
+⚠️ Warnings| Sistema di avvertimenti
+⚡ Anti-Flood| Protezione dai messaggi ripetuti
+🧹 Auto-Clean| Pulizia automatica
+🚀 Fast Response| Risposte rapide
+⚙️ Custom Settings| Configurazioni personalizzabili
 
-termux-setup-storage
-apt update
-apt upgrade
-pkg update && pkg upgrade
-pkg install python
-pkg install python2
-pkg install bash
-pkg install libwebp
-pkg install git -y
-pkg install nodejs -y 
-pkg install ffmpeg -y 
-pkg install wget
-pkg install imagemagick -y
+---
+
+◈・TECH STACK
+
+<div align="center"><img src="https://skillicons.dev/icons?i=javascript,nodejs,npm,git"/><br/><br/>
+
+"JavaScript" ・ "Node.js" ・ "NPM" ・ "JSON" ・ "API"
+
+</div>---
+
+⚡・INSTALLATION
+
+01 — Clone the repository
+
 git clone https://github.com/Rileydomina333/Origami.git
 cd Origami
-yarn install 
-npm i
+
+02 — Install dependencies
+
+yarn install
+npm install
+
+03 — Start the bot
+
 npm start
 
-🟣 Commands
+<details>
+<summary>🟣 Additional Termux setup</summary>termux-setup-storage
+pkg update && pkg upgrade -y
+pkg install python bash git nodejs ffmpeg wget imagemagick libwebp -y
 
-Comando| Descrizione
-"/help"| Mostra i comandi
+</details>---
+
+🟣・COMMANDS
+
+Command| Description
+"/help"| Mostra tutti i comandi
 "/ping"| Controlla la latenza
 "/ban"| Bannare un utente
 "/kick"| Espellere un utente
@@ -66,22 +73,32 @@ Comando| Descrizione
 "/unmute"| Rimuovere il mute
 "/rules"| Mostrare le regole
 
-I comandi dipendono dalle funzionalità implementate.
+<sub>※ I comandi dipendono dalle funzionalità effettivamente implementate.</sub>
 
-◈ Owner
+---
 
-Riley
+👑・OWNER
 
-Founder & Owner of Origami Bot.
+<div align="center"><img src="https://img.shields.io/badge/FOUNDER-RILEY-7B2CBF?style=for-the-badge&logo=github&logoColor=white"/>RILEY
 
-🟣 Project
+Founder & Owner of Origami Bot
 
-Origami Bot nasce con l'obiettivo di offrire uno strumento di moderazione semplice, veloce e affidabile.
+Building something different.
 
-<p align="center">
-  **◈ ORIGAMI BOT ◈**
-  <br/>
-  <i>Powerful moderation. Maximum performance.</i>
-  <br/><br/>
-  **✦ Made by Riley ✦**
-</p>
+</div>---
+
+◈・PROJECT VISION
+
+Origami Bot nasce con una missione precisa: rendere la moderazione delle community più semplice, veloce ed efficiente.
+
+Un progetto pensato per evolversi continuamente, con particolare attenzione a prestazioni, affidabilità e personalizzazione.
+
+---
+
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:240046,50:7B2CBF,100:C77DFF&height=120&section=footer&animation=fadeIn" width="100%"/>🟣 ORIGAMI BOT
+
+POWERFUL MODERATION. MAXIMUM PERFORMANCE.
+
+"◈ MADE WITH PRECISION BY RILEY ◈"
+
+<img src="https://img.shields.io/badge/ORIGAMI-BOT-7B2CBF?style=flat-square"/></div>
