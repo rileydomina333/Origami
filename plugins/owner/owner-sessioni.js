@@ -59,8 +59,6 @@ const handler = async (message, { conn, isOwner, isROwner }) => {
         `💨 *PULIZIA SESSIONI COMPLETATA!*\n\n` +
         `🗑️ File eliminati: ${deletedCount}\n` +
         `🔒 File conservati: ${skippedCount}\n\n` +
-        `📁 Cartella: ${sessionFolder}\n` +
-        `✅ creds.json conservato.`
     }, { quoted: message });
 
   } catch (error) {
