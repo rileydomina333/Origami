@@ -55,7 +55,7 @@ const handler = async (message, { conn, isOwner, isROwner }) => {
 
     await conn.sendMessage(message.chat, {
       text:
-        `💨 𝐇𝐨 𝐫𝐢𝐦𝐨𝐬𝐬𝐨 ${deletedCount} 𝐟𝐢𝐥𝐞 𝐝𝐢 𝐬𝐞𝐬𝐬𝐢𝐨𝐧𝐞 𝐜𝐨𝐧 𝐬𝐮𝐜𝐜𝐞𝐬𝐬𝐨! 🚀\n\n` +
+        `💨 𝐇𝐨 𝐫𝐢𝐦𝐨𝐬𝐬𝐨 ${deletedCount} 𝐟𝐢𝐥𝐞 𝐝𝐢 𝐬𝐞𝐬𝐬𝐢𝐨𝐧𝐞 𝐜𝐨𝐧 𝐬𝐮𝐜𝐜𝐞𝐬𝐬𝐨! \n\n` +
         `> © 𝐎𝐫𝐢𝐠𝐚𝐦𝐢 𝐁𝐨𝐭`
     }, { quoted: message });
 
