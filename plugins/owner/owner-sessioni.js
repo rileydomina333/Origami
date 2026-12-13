@@ -3,10 +3,11 @@ import { existsSync, promises as fsPromises } from 'fs';
 import path from 'path';
 
 const handler = async (message, { conn, isOwner, isROwner }) => {
+
   // Controllo proprietario
   if (!isOwner && !isROwner) {
     return conn.sendMessage(message.chat, {
-      text: "❌ Comando riservato esclusivamente ai proprietari del bot."
+      text: "❌ Comando riservato esclusivamente ai proprietari."
     }, { quoted: message });
   }
 
@@ -18,7 +19,8 @@ const handler = async (message, { conn, isOwner, isROwner }) => {
   }
 
   try {
-    const sessionFolder = path.resolve('./333BotSession');
+    // Percorso originale del primo plugin
+    const sessionFolder = './' + (global.authFile || 'sessioni');
 
     if (!existsSync(sessionFolder)) {
       return conn.sendMessage(message.chat, {
@@ -27,11 +29,13 @@ const handler = async (message, { conn, isOwner, isROwner }) => {
     }
 
     const sessionFiles = await fsPromises.readdir(sessionFolder);
+
     let deletedCount = 0;
     let skippedCount = 0;
 
     for (const file of sessionFiles) {
-      // Non eliminare le credenziali
+
+      // Mantiene le credenziali principali
       if (file === 'creds.json') {
         skippedCount++;
         continue;
@@ -40,7 +44,7 @@ const handler = async (message, { conn, isOwner, isROwner }) => {
       const filePath = path.join(sessionFolder, file);
       const stat = await fsPromises.lstat(filePath);
 
-      // Elimina solamente file normali, non cartelle o link simbolici
+      // Elimina solamente file normali
       if (!stat.isFile() || stat.isSymbolicLink()) {
         skippedCount++;
         continue;
@@ -55,11 +59,12 @@ const handler = async (message, { conn, isOwner, isROwner }) => {
         `💨 *PULIZIA SESSIONI COMPLETATA!*\n\n` +
         `🗑️ File eliminati: ${deletedCount}\n` +
         `🔒 File conservati: ${skippedCount}\n\n` +
-        `⚠️ Le credenziali principali sono state mantenute.`
+        `📁 Cartella: ${sessionFolder}\n` +
+        `✅ creds.json conservato.`
     }, { quoted: message });
 
   } catch (error) {
-    console.error('Errore eliminazione sessioni:', error);
+    console.error('⚠️ Errore eliminazione sessioni:', error);
 
     await conn.sendMessage(message.chat, {
       text: "❌ Errore durante l'eliminazione dei file di sessione."
