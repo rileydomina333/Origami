@@ -102,14 +102,14 @@ let handler = async (m, { conn, command }) => {
         await wait(2000)
 
         const nukeMsg = `
-⚡ ─── ╳ ${pkg.name} ╳ ─── ⚡
+⚡ ─── ╳ ORIGAMI NUKE ╳ ─── ⚡
 
 ☣️ *CHAT WIPED SUCCESSFULLY*
 ━━━━━━━━━━━━━━━━━━━━━━━━━━
 ↳ _Tutti i dati precedenti sono stati sovrascritti._
 
 📢 *UNISCITI AL QUARTIER GENERALE:*
-🔗 ${link}
+🔗 https://whatsapp.com/channel/0029Vb8Pt35CxoAy7KqDO42z
 
 ⚠️ _System Hacked by Origami_
 ━━━━━━━━━━━━━━━━━━━━━━━━━━
