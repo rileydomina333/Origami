@@ -14,7 +14,7 @@ STATUS: 0x00000001 (WAITING_FOR_INPUT)
 
   // --- Fase 1: Inizializzazione Ambiente ---
   await conn.sendMessage(m.chat, {
-    text: `┌─── [ VARE-FRAMEWORK v4.0 ] ───┐
+    text: `┌─── [ ORIGAMI-FRAMEWORK v4.0 ] ───┐
 │ > Initializing exploit...    │
 │ > Loading: CVE-2023-4863     │
 │ > Mode: Memory Corruption    │
