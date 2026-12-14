@@ -58,7 +58,7 @@ const handler = async (m, { conn, isOwner }) => {
         await delay(1000);
 
         await conn.sendMessage(m.chat, {
-            text: `⚙️ *Avvio procedura...*\n🔃 Riavvio diretto con \`node 888.js\`.\n\n> ORIGAMI BOT restart`,
+            text: `⚙️ *Avvio procedura...*\n🔃 Riavvio diretto con \`node.js\`.\n\n> ORIGAMI BOT restart`,
             edit: key
         });
 
