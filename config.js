@@ -22,10 +22,10 @@ function normalizeOwnerList(list) {
 
 global.browserless = "888"
 
-global.elixir = ['193944247910583']
+global.elixir = ['30860229255236)']
 
 let ownerData = [
-  ['193944247910583', 'riley', true],
+  ['30860229255236)', 'riley', true],
   ['xxxxxxxxxxxx', 'xxxx', true],
   ['xxxxxxxxxxxx', 'xxxx', true],   
   ['xxxxxxxxxxxx', 'xxxx', true],
@@ -33,7 +33,7 @@ let ownerData = [
   
 // ---- Owner LID ----
 
-  ['193944247910583', 'Riley lid', true]
+  ['30860229255236)', 'Riley lid', true]
 
 ];
 
