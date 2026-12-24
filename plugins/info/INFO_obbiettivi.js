@@ -31,7 +31,7 @@ const handler = async (m, { conn }) => {
     },
     message: {
       locationMessage: {
-        name: "🎯 OBIETTIVI 888",
+        name: "🎯 OBIETTIVI RLY",
         jpegThumbnail: await loadBalIcon(),
         vcard: `BEGIN:VCARD\nVERSION:3.0\nN:Sy;Bot;;;\nFN:y\nitem1.TEL;waid=${m.sender.split('@')[0]}:${m.sender.split('@')[0]}\nitem1.X-ABLabel:Ponsel\nEND:VCARD`
       }
@@ -47,7 +47,7 @@ const handler = async (m, { conn }) => {
   }
 
   const text = `
-🎯 *OBIETTIVI UTENTE ORIGAMI*
+🎯 *OBIETTIVI UTENTE RLY*
 
 • Messaggi inviati: ${user.messaggi > 0 ? '✅' : '❌'}
 • Raggiungi 10.000 messaggi: ${user.messaggi > 10000 ? '✅' : '❌'}
