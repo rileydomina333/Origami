@@ -26,7 +26,7 @@ let handler = async (m, { conn }) => {
     key: {
       participants: '0@s.whatsapp.net',
       fromMe: false,
-      id: '888InfoUser'
+      id: 'rlyInfoUser'
     },
     message: {
       locationMessage: {
@@ -52,7 +52,7 @@ let handler = async (m, { conn }) => {
     `📝 *Registrazione*\n${regInfo}\n\n` +
     `📊 *Statistiche*\n` +
     `• Messaggi: ${u.messaggi || 0}\n` +
-    `• Conto: ${u.bank || 0} 888COIN\n` +
+    `• Conto: ${u.bank || 0} COIN\n` +
     `• Warn: ${u.warn || 0}/3 ${warnEmoji}\n` +
     `• Segnalazioni: ${curse}\n\n` +
     `🤳 *Social*\n` +
