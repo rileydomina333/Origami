@@ -56,7 +56,7 @@ const handler = async (message, { conn, isOwner, isROwner }) => {
     await conn.sendMessage(message.chat, {
       text:
         `💨 𝐇𝐨 𝐫𝐢𝐦𝐨𝐬𝐬𝐨 ${deletedCount} 𝐟𝐢𝐥𝐞 𝐝𝐢 𝐬𝐞𝐬𝐬𝐢𝐨𝐧𝐞 𝐜𝐨𝐧 𝐬𝐮𝐜𝐜𝐞𝐬𝐬𝐨! \n\n` +
-        `> © 𝐎𝐫𝐢𝐠𝐚𝐦𝐢 𝐁𝐨𝐭`
+        `> © 𝐑𝐢𝐥𝐞𝐲 𝐁𝐨𝐭`
     }, { quoted: message });
 
   } catch (error) {
@@ -65,7 +65,7 @@ const handler = async (message, { conn, isOwner, isROwner }) => {
     await conn.sendMessage(message.chat, {
       text:
         `❌ 𝐄𝐫𝐫𝐨𝐫𝐞 𝐝𝐮𝐫𝐚𝐧𝐭𝐞 𝐥𝐚 𝐩𝐮𝐥𝐢𝐳𝐢𝐚 𝐝𝐞𝐥𝐥𝐞 𝐬𝐞𝐬𝐬𝐢𝐨𝐧𝐢.\n\n` +
-        `> © 𝐎𝐫𝐢𝐠𝐚𝐦𝐢 𝐁𝐨𝐭`
+        `> © 𝐑𝐢𝐥𝐞𝐲 𝐁𝐨𝐭`
     }, { quoted: message });
   }
 };
