@@ -123,14 +123,14 @@ const handler = async (m, { conn, usedPrefix }) => {
     await conn.sendMessage(m.chat, {
       image: { url: imgPath },
       caption,
-      footer: '『 O R I G A M I • B O T 』',
+      footer: '『 R I L E Y • B O T 』',
       buttons,
       headerType: 4
     }, { quoted: m })
   } else {
     await conn.sendMessage(m.chat, {
       text: caption,
-      footer: '『 O R I G A M I • B O T 』',
+      footer: '『 R I L E Y • B O T 』',
       buttons,
       headerType: 1
     }, { quoted: m })
