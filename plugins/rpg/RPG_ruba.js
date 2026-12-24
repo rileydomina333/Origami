@@ -94,7 +94,7 @@ Pagata con: ${sourceText}
     let multa = Math.floor(Math.random() * 50) + 20
     const paid = payFine(multa)
     uSender.warn = (uSender.warn || 0) + 1
-    const sourceText = formatFineSource(paid) || '*0 888COIN*'
+    const sourceText = formatFineSource(paid) || '*0 COIN*'
 
     testo = `
 🚨 *Sei stato scoperto!*
@@ -128,7 +128,7 @@ Pagata con: ${sourceText}
 Hai rubato *${rubato} COIN* (${percentuale}%)
 A: @${who.split('@')[0]}
 
-Ottimo colpo, soldato origami.
+Ottimo colpo, soldato rly.
 `.trim()
   }
 
