@@ -43,11 +43,11 @@ let handler = async (m, { conn }) => {
   if (chance < 1) {
     griglia[0] = griglia[1] = griglia[2] = "🩸";
     premio = 15000;
-    risultato = `🎉 *JACKPOT ORIGAMI!*\nHai vinto *15000 COIN*!`;
+    risultato = `🎉 *JACKPOT RILEY!*\nHai vinto *15000 COIN*!`;
     user.money += premio;
   }
 
-  // BOMBA — Grafica Premium 888
+  // BOMBA — Grafica Premium
   else if (griglia.includes("💣")) {
     risultato = `💥 *BOMBA!*\nHai perso *2000 COIN*!`;
     user.bank = Math.max(0, user.bank - 2000);
@@ -66,7 +66,7 @@ let handler = async (m, { conn }) => {
   }
 
   const messaggio = `
-🎟️ *GRATTA & VINCI ORIGAMI*
+🎟️ *GRATTA & VINCI RILEY*
 
 ${griglia[0]} │ ${griglia[1]} │ ${griglia[2]}
 
