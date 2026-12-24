@@ -59,7 +59,7 @@ export async function before(m, { conn, isAdmin, isBotAdmin, isOwner, isROwner }
       });
 
       await conn.sendMessage(m.chat, {
-        text: `⚠️ *Antitossico attivato*\n\n👤 @${m.sender.split('@')[0]}\n📝 Messaggio con contenuto tossico rimosso`,
+        text: `⚠️ *Antitossico attivato - RILEY HA MESSO IL PRESERVATIVO*\n\n👤 @${m.sender.split('@')[0]}\n📝 Messaggio con contenuto tossico rimosso`,
         mentions: [m.sender]
       });
 
