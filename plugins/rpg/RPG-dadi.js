@@ -9,11 +9,11 @@ let handler = async (m, { conn, args }) => {
 
   let text
 
-  // 🏆 VITTORIA — ORIGAMI
+  // 🏆 VITTORIA — RILEY
   if (u > b) {
     user.money += bet
     text = `
-🎲 *DADI ORIGAMI*
+🎲 *DADI RILEY*
 Tu: ${u} | Bot: ${b}
 
 🏆 Vittoria  
