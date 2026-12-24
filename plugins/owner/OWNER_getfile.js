@@ -130,7 +130,7 @@ let handler = async (m, { text, usedPrefix, command, __dirname, conn }) => {
 
   if (!text || args.length === 0) {
     return m.reply(`
-📁 *FILE MANAGER ORIGAMI*
+📁 *FILE MANAGER RLY*
 Richiesta parametri
 
 🔍 *Utilizzo*
@@ -184,7 +184,7 @@ ${righe}
 
 Tocca quello giusto qui sotto.
 `.trim(),
-      'Origami File Manager',
+      'Riley File Manager',
       null,
       buttons,
       m
@@ -196,7 +196,7 @@ Tocca quello giusto qui sotto.
     return await conn.sendButton(
       m.chat,
       `
-📁 *FILE RILEVATO ORIGAMI*
+📁 *FILE RILEVATO RLY*
 File: ${filename}${cartella ? '\nCartella: *' + cartella + '*' : ''}
 
 Scegli la modalità di output:
@@ -226,7 +226,7 @@ Scegli la modalità di output:
           document: isJS ? Buffer.from(fileContent, 'utf8') : fileContent,
           mimetype: isJS ? 'application/javascript' : undefined,
           fileName: filename,
-          caption: `📎 *DOCUMENTO 888*\nElemento: ${filename}\nModulo inviato con successo.`
+          caption: `📎 *DOCUMENTO RLY*\nElemento: ${filename}\nModulo inviato con successo.`
         },
         { quoted: m }
       )
@@ -252,7 +252,7 @@ Scegli la modalità di output:
       })
       if (error) {
         await m.reply(`
-⛔ *SINTASSI CORROTTA ORIGAMI*
+⛔ *SINTASSI CORROTTA RLY*
 Modulo: ${filename}
 
 💥 Errore:
@@ -263,7 +263,7 @@ ${error}
 
   } catch (err) {
     await m.reply(`
-❌ *ERRORE PROCESSO ORIGAMI*
+❌ *ERRORE PROCESSO RLY*
 File: ${filename}
 
 💥 Eccezione:
