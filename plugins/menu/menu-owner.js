@@ -41,7 +41,7 @@ let handler = async (m, { conn, usedPrefix: prefix }) => {
   }
 
   const menuText = `
-🔐 *MENU OWNER ORIGAMI*
+🔐 *MENU OWNER*
 Livello: Sviluppatore / Creatore Core
 
 ⚙️ *Gestione Bot & Credenziali*
