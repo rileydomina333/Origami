@@ -41,7 +41,7 @@ let baileysCache = { value: null, at: 0 }
 const BAILEYS_TTL_MS = 6 * 60 * 60 * 1000
 
 const handler = async (m, { conn, usedPrefix }) => {
-  const nomeBot = 'ORIGAMI BOT'
+  const nomeBot = 'RILEY BOT'
   const versioneBot = global.versione || 'N/D'
 
   // Versione Baileys con cache
