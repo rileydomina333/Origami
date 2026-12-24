@@ -64,7 +64,7 @@ return m.reply('⚠️ 𝐍𝐨𝐧 𝐩𝐮𝐨𝐢 𝐫𝐢𝐦𝐮𝐨𝐯�
 }
 
 await conn.sendMessage(m.chat, {
-text: `🚨⛓️ *𝐀𝐓𝐓𝐄𝐍𝐙𝐈𝐎𝐍𝐄,  𝐏𝐄𝐃𝐎 𝐀𝐋𝐋'𝐈𝐍𝐓𝐄𝐑𝐍𝐎 𝐃𝐄𝐋𝐋𝐀 𝐂𝐇𝐀𝐓 𝐀𝐕𝐕𝐈𝐒𝐓𝐀𝐓𝐎* ⛓️🚨
+text: `🚨⛓️ *𝐀𝐓𝐓𝐄𝐍𝐙𝐈𝐎𝐍𝐄,𝐏𝐄𝐃𝐎 𝐀𝐋𝐋'𝐈𝐍𝐓𝐄𝐑𝐍𝐎 𝐃𝐄𝐋𝐋𝐀 𝐂𝐇𝐀𝐓 𝐀𝐕𝐕𝐈𝐒𝐓𝐀𝐓𝐎* ⛓️🚨
 
 @${mention.split('@')[0]}
 
@@ -77,7 +77,7 @@ await new Promise(resolve => setTimeout(resolve, 3000))
 await conn.groupParticipantsUpdate(m.chat, [mention], 'remove')
 
 await conn.sendMessage(m.chat, {
-text: `🛡️ 𝐏𝐄𝐃𝐎 𝐑𝐈𝐌𝐎𝐒𝐒𝐎 𝐂𝐎𝐍 𝐒𝐔𝐂𝐂𝐄𝐒𝐒𝐎 🛡️
+text: `🛡️ 𝐏𝐄𝐃𝐎 𝐑𝐈𝐌𝐎𝐒𝐒𝐎 𝐂𝐎𝐍 𝐒𝐔𝐂𝐂𝐄𝐒𝐒𝐎 - RILEY HA MESSO IL PRESERVATIVO 🛡️
 
 ✅ 𝐎𝐫𝐚 𝐥𝐞 𝐫𝐚𝐠𝐚𝐳𝐳𝐞 𝐝𝐞𝐥 𝐠𝐫𝐮𝐩𝐩𝐨 𝐬𝐨𝐧𝐨 𝐚𝐥 𝐬𝐢𝐜𝐮𝐫𝐨.
 
