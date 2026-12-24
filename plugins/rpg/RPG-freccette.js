@@ -15,7 +15,7 @@ let handler = async (m, { conn, args, command }) => {
 
     return conn.sendMessage(m.chat, {
       text: `
-🎯 *FRECCETTE ORIGAMI*
+🎯 *FRECCETTE RLY*
 💰 Portafoglio: *${money} COIN*
 
 Colpisci il bersaglio:
@@ -52,7 +52,7 @@ più punti fai, più vinci.
     let win = 0
 
     let text = `
-🎯 *FRECCETTA ORIGAMI*
+🎯 *FRECCETTA RLY*
 Punteggio: *${score}*
 `.trim() + "\n\n"
 
