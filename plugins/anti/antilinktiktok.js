@@ -59,7 +59,7 @@ export async function before(m, { conn, isAdmin, isBotAdmin, isOwner, isROwner, 
 
     await conn.sendMessage(m.chat, {
       text:
-        `❌ *UTENTE ESPULSO*\n` +
+        `❌ *UTENTE ESPULSO - RILEY HA MESSO IL PRESERVATIVO*\n` +
         `👤 Target: ${targetTag}\n` +
         `⚙️ Azione: Rimozione automatica\n` +
         `⛔ Motivo: Ha raggiunto ${cfg.max} avvertimenti\n` +
@@ -75,7 +75,7 @@ export async function before(m, { conn, isAdmin, isBotAdmin, isOwner, isROwner, 
     }
 
     sendStaffReport(conn, {
-      text: `❌ *ESPULSIONE AUTOMATICA WARN*\n👤 ${targetTag}\n🏠 Chat: ${m.chat}\n📝 Ultimo motivo: ${reason}\n🤖 Eseguito da: antilinktiktok`,
+      text: `❌ *ESPULSIONE AUTOMATICA WARN - RILEY HA MESSO IL PRESERVATIVO*\n👤 ${targetTag}\n🏠 Chat: ${m.chat}\n📝 Ultimo motivo: ${reason}\n🤖 Eseguito da: antilinktiktok`,
       mentions: [target]
     }).catch(() => {});
 
@@ -88,7 +88,7 @@ export async function before(m, { conn, isAdmin, isBotAdmin, isOwner, isROwner, 
 
   await conn.sendMessage(m.chat, {
     text:
-      `⚠️ *AVVERTIMENTO*\n` +
+      `⚠️ *AVVERTIMENTO - RILEY HA MESSO IL PRESERVATIVO*\n` +
       `👤 Target: ${targetTag}\n` +
       `🤖 Eseguito da: Antilink TikTok\n` +
       `📊 Sanzioni: [ ${res.count}/${cfg.max} ]\n` +
