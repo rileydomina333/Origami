@@ -2,7 +2,7 @@
 
 const handler = async (m, { conn, usedPrefix: prefix }) => {
   const menuText = `
-👑 *MENU ADMIN ORIGAMI*
+👑 *MENU ADMIN*
 Privilegi Amministratore
 
 👥 *Gestione Utenti*
