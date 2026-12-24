@@ -145,7 +145,7 @@ async function showFilteredList(m, conn, usedPrefix, filter, filterLower, entrie
   };
   const bold = str => str.split('').map(c => BOLD_MAP[c] || c).join('');
 
-  let out = "🇰 *PLUGIN MANAGER ORIGAMI*\n📂 " + title + "\n📊 Trovati: " + filtered.length + "\n🟢 Attivi: " + attivi.length + "\n🔴 Disabilitati: " + disabilitati.length + "\n\n";
+  let out = "🇰 *PLUGIN MANAGER RLY*\n📂 " + title + "\n📊 Trovati: " + filtered.length + "\n🟢 Attivi: " + attivi.length + "\n🔴 Disabilitati: " + disabilitati.length + "\n\n";
 
   if (attivi.length) {
     out += "🟢 *Attivi:*\n";
