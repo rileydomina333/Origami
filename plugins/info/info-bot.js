@@ -9,13 +9,13 @@ let handler = async (m, { conn }) => {
   const plugins = Object.keys(global.plugins || {}).length
 
   const txt =
-`⚡ *ORIGAMI BOT — Sistema Ufficiale*
+`⚡ *RILEY BOT — Sistema Ufficiale*
 Benvenuto nel pannello principale.
 
-✨ *Pannello Informazioni Origami* ✨
+✨ *Pannello Informazioni Riley* ✨
 
 👑 *Creatore:*
-• https://wa.me/639552686323
+• https://wa.me/+528184996530
 
 🤖 *Nome Bot:* ORIGAMI BOT
 📦 *Versione:* 1.00
