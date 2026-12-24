@@ -148,7 +148,7 @@ let handler = async (m, { conn, args, isBotAdmin }) => {
   const text = args.join(' ').trim()
   if (!text) {
     return conn.reply(m.chat,
-`⏳ *Ritardatag 888*\n
+`⏳ *Ritardatag RLY*\n
 Uso: .ritardatag <messaggio>\n
 Esempio: .ritardatag Buongiorno a tutti\n
 ━━━━━━━━━━━━━━━━━━━━━━\n
