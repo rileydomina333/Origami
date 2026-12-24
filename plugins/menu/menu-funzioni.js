@@ -44,7 +44,7 @@ let handler = async (m, { conn, usedPrefix, isOwner, isROwner }) => {
   const p = usedPrefix
 
   const menuText = `
-⚙️ *FUNZIONI ORIGAMI SECURITY*
+⚙️ *FUNZIONI RILEY SECURITY*
 Stato pannello: Moduli di Sicurezza
 
 🔧 *Funzioni Gruppo*
