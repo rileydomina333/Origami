@@ -7,7 +7,7 @@ let handler = async (m, { conn, text, usedPrefix, command }) => {
         await conn.sendRichMessage(m.chat, [
             { 
                 messageType: 2, 
-                messageText: `🤖 *AGENTE AI RICCO | ORIGAMI-BOT*\n\nHo elaborato la tua richiesta:\n"\${text}"` 
+                messageText: `🤖 *AGENTE AI RICCO | RILEY-BOT*\n\nHo elaborato la tua richiesta:\n"\${text}"` 
             },
             {
                 messageType: 5,
