@@ -16,7 +16,7 @@ let handler = async (m, { conn, args }) => {
   if (a === b && b === c) {
     user.money += bet * 2
     text = `
-🎰 *SLOT ORIGAMI*
+🎰 *RILEY SLOT*
 ${a} ${b} ${c}
 
 💎 *JACKPOT!*
@@ -32,7 +32,7 @@ Guadagni: *+${bet * 2} COIN*
     if (user.money < 0) user.money = 0
 
     text = `
-🎰 *SLOT ORIGAMI*
+🎰 *RILEY SLOT*
 ${a} ${b} ${c}
 
 💀 Hai perso:
