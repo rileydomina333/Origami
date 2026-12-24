@@ -9,7 +9,7 @@ async function handler(m, { conn }) {
   if (user.magazzino.length === 0) {
     return conn.sendMessage(m.chat, { 
       text: `
-📦 *MAGAZZINO ORIGAMI*
+📦 *MAGAZZINO RLY*
 Il tuo magazzino è attualmente vuoto.
 Nessuna merce disponibile.
 `.trim()
@@ -18,7 +18,7 @@ Nessuna merce disponibile.
 
   // 📦 LISTA MERCE — 888
   let testo = `
-📦 *MAGAZZINO ORIGAMI*
+📦 *MAGAZZINO RLY*
 Merce disponibile:
 `.trim()
 
