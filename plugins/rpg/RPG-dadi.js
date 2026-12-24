@@ -40,7 +40,7 @@ Tu: ${u} | Bot: ${b}
   // 😐 PAREGGIO — 888
   else {
     text = `
-🎲 *DADI ORIGAMI*
+🎲 *DADI RILEY*
 Tu: ${u} | Bot: ${b}
 
 😐 Pareggio
