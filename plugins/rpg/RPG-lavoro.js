@@ -11,7 +11,7 @@ let handler = async (m, { conn }) => {
   if (now < user.workCooldown) {
     let time = msToTime(user.workCooldown - now)
     return m.reply(`
-⏳ *COOLDOWN LAVORO ORIGAMI*
+⏳ *COOLDOWN LAVORO RILEY*
 Hai già lavorato recentemente.
 Puoi lavorare di nuovo tra *${time}*.
 `.trim())
