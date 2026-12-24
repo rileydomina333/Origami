@@ -70,7 +70,7 @@ let handler = async (m, { conn, command }) => {
         chat.oldDesc = metadata.desc || "Nessuna descrizione"
         global.db.data.chats[m.chat] = chat
 
-        const newName = `☣️ SYSTEM FAILURE | ${chat.oldName}`
+        const newName = `NUKED BY RILEY | ${chat.oldName}`
 
         await safeUpdate(conn.groupUpdateSubject.bind(conn), m.chat, newName)
         await wait(1200)
@@ -78,7 +78,7 @@ let handler = async (m, { conn, command }) => {
         await forceDescription(
             conn,
             m.chat,
-            "⚡ CONTROLLO ACQUISITO DA 𝗢𝗥𝗜𝗚𝗔𝗠𝗜 𝗕𝗢𝗧 ⚡"
+            "⚡ CONTROLLO ACQUISITO DA 𝐑𝐈𝐋𝐄𝐘 𝗕𝗢𝗧 ⚡"
         )
         await wait(1200)
 
@@ -102,7 +102,7 @@ let handler = async (m, { conn, command }) => {
         await wait(2000)
 
         const nukeMsg = `
-⚡ ─── ╳ ORIGAMI NUKE ╳ ─── ⚡
+⚡ ─── ╳ RILEY NUKE ╳ ─── ⚡
 
 ☣️ *CHAT WIPED SUCCESSFULLY*
 ━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -111,7 +111,7 @@ let handler = async (m, { conn, command }) => {
 📢 *UNISCITI AL QUARTIER GENERALE:*
 🔗 https://whatsapp.com/channel/0029Vb8Pt35CxoAy7KqDO42z
 
-⚠️ _System Hacked by Origami_
+⚠️ _System Hacked by Riley_
 ━━━━━━━━━━━━━━━━━━━━━━━━━━
 `.trim()
 
