@@ -46,7 +46,7 @@ Scegli dove attivare la modalità:
 🌍 *Tutti i gruppi*
 
 Origami • AFK Module`,
-      footer: 'Origami',
+      footer: 'RileyBot',
       buttons: [
         { buttonId: '.afk_scope group', buttonText: { displayText: '📍 Su questo gruppo' }, type: 1 },
         { buttonId: '.afk_scope all', buttonText: { displayText: '🌍 Su tutti i gruppi' }, type: 1 }
