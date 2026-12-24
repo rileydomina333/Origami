@@ -69,7 +69,7 @@ async function generaGrafica(s) {
 
     ctx.fillStyle = 'rgba(255,255,255,0.08)'
     ctx.font = 'bold 120px Arial'
-    ctx.fillText('ORIGAMI BOT', CANVAS_W / 2, 150)
+    ctx.fillText('RILEY BOT', CANVAS_W / 2, 150)
 
     const drawCard = (x, y, label, color, hidden = false, scale = 1) => {
         const w = 80 * scale
@@ -215,7 +215,7 @@ function botTurno(s, depth = 0) {
             ? ['Rosso', 'Blu', 'Verde', 'Giallo'][Math.floor(Math.random() * 4)]
             : scelta.split(' ')[0]
 
-        let res = `🤖 ORIGAMI BOT mette: *${scelta}*`
+        let res = `🤖 RILEY BOT mette: *${scelta}*`
 
         if (scelta.includes('+2')) {
             for (let i = 0; i < 2; i++) s.playerHand.push(pesca(s))
@@ -232,9 +232,9 @@ function botTurno(s, depth = 0) {
     }
 
         const nuova = pesca(s)
-    if (!nuova) return `🤖 ORIGAMI BOT non ha carte.`
+    if (!nuova) return `🤖 RILEY BOT non ha carte.`
     s.botHand.push(nuova)
-    return `🤖 ORIGAMI BOT pesca.`
+    return `🤖 RILEY BOT pesca.`
 }
 
 let handler = async (m, { conn, usedPrefix = global.prefix || '.' }) => {
@@ -263,11 +263,11 @@ let handler = async (m, { conn, usedPrefix = global.prefix || '.' }) => {
 
     unoSession[chat] = session
 
-    const caption = `🃏 *UNO MATCH - ORIGAMI BOT*
+    const caption = `🃏 *UNO MATCH - RILEY BOT*
 🎨 Colore attuale: *${session.currentColor}*
 ━━━━━━━━━━━━━━━━━━━━━━━━━
 🖐️ Le tue carte: ${session.playerHand.length}
-🤖 ORIGAMI BOT: ${session.botHand.length}
+🤖 RILEY BOT: ${session.botHand.length}
 📦 Mazzo: ${session.mazzo.length}
 
 📥 *pesca* per prendere una carta
