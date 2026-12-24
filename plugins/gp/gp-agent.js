@@ -1,5 +1,5 @@
 let handler = async (m, { conn, text, usedPrefix, command }) => {
-    if (!text) return m.reply(`🤖 Ciao! Sono l'agente avanzato di 888-BOT.\nChiedimi qualcosa, ad esempio:\nusedPrefix{command} generami un report di vendita`);
+    if (!text) return m.reply(`🤖 Ciao! Sono l'agente avanzato di RLY-BOT.\nChiedimi qualcosa, ad esempio:\nusedPrefix{command} generami un report di vendita`);
 
     await conn.sendPresenceUpdate('composing', m.chat);
 
