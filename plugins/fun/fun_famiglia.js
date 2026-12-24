@@ -69,7 +69,7 @@ const handler = async (m, { conn }) => {
   }
 
   const testo =
-`👨‍👩‍👧 *𝐅𝐀𝐌𝐈𝐆𝐋𝐈𝐀  𝗢𝗥𝗜𝗚𝗔𝗠𝗜*
+`👨‍👩‍👧 **RILEY FAMILY**
 
 👤 *Utente:* ${tag}
 
