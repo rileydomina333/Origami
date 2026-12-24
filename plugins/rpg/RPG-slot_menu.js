@@ -5,7 +5,7 @@ let handler = async (m, { conn }) => {
   const bet = (x) => money >= x ? `.slotplay ${x}` : `no_${x}`
 
   const text = `
-🎰 *ORIGAMI SLOT*
+🎰 *RILEY SLOT*
 💰 Portafoglio: *${money} COIN*
 
 Scegli l'importo da puntare:
