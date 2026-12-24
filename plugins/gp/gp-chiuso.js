@@ -1,6 +1,6 @@
 import pkg from '../../package.json' with { type: 'json' }
 
-const MESSAGE = "« 🔒 »  *GRUPPO CHIUSO*\n\n> *Le porte si chiudono. Solo le divinità regnano in questo spazio.*"
+const MESSAGE = "« 🔒 »  *GRUPPO CHIUSO*\n\n> *ORA PARLA RILEY.*"
 
 const BUTTONS = [
   {
