@@ -49,7 +49,7 @@ async function handler(m, { conn }) {
   const tag = who.split('@')[0]
 
   const confirmText = `
-🏦 𝐁𝐀𝐍𝐂𝐀 𝗢𝗥𝗜𝗚𝗔𝗠𝗜 𝗕𝗢𝗧
+🏦 𝐁𝐀𝐍𝐂𝐀 𝐑𝐈𝐋𝐄𝐘 𝗕𝗢𝗧
 
 💸 Stai per inviare: * COIN${count}*
 🏷️ IBAN: ${ibanTarget}
