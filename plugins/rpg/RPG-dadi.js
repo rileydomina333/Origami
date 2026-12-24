@@ -27,7 +27,7 @@ Tu: ${u} | Bot: ${b}
   else if (u < b) {
     user.money -= bet
     text = `
-🎲 *DADI ORIGAMI*
+🎲 *DADI RILEY*
 Tu: ${u} | Bot: ${b}
 
 💀 Sconfitta  
