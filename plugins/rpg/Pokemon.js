@@ -165,7 +165,7 @@ Attendi ancora *${minuti} minuto${minuti>1?'i':''}* prima di catturare un altro 
 
     if(!lista.length){
       return m.reply(`
-📭 *POKÉDEX VUOTO ORIGAMI*
+📭 *POKÉDEX VUOTO RILEY*
 Non hai ancora catturato nessun Pokémon.
 Usa *.cattura* per iniziare.
 `.trim())
@@ -180,7 +180,7 @@ Usa *.cattura* per iniziare.
     })
 
     return m.reply(`
-📖 *IL TUO POKÉDEX ORIGAMI*
+📖 *IL TUO POKÉDEX RILEY*
 Totale: ${lista.length}/${TOTAL_POKEMON}
 
 ${righe.join("\n")}
@@ -191,7 +191,7 @@ ${righe.join("\n")}
   if(command==='pokemon'){
     if(!args[0]){
       return m.reply(`
-📖 *USO COMANDO ORIGAMI*
+📖 *USO COMANDO RILEY*
 .pokemon <nome/id>
 Puoi vedere solo Pokémon già catturati.
 `.trim())
@@ -204,7 +204,7 @@ Puoi vedere solo Pokémon già catturati.
 
     if(!trovato){
       return m.reply(`
-❌ *NON TROVATO ORIGAMI*
+❌ *NON TROVATO RILEY*
 Non hai ancora catturato *${query.toUpperCase()}*.
 Usa *.cattura* per trovarlo.
 `.trim())
