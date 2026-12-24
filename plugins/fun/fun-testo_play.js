@@ -27,7 +27,7 @@ let handler = async (m, { conn }) => {
 
 ${lyrics}
 
->  𝗢𝗥𝗜𝗚𝗔𝗠𝗜 𝗕𝗢𝗧 • 𝐋𝐲𝐫𝐢𝐜𝐬 𝐌𝐨𝐝𝐮𝐥𝐞`
+>  *RILEY BOT* • 𝐋𝐲𝐫𝐢𝐜𝐬 𝐌𝐨𝐝𝐮𝐥𝐞`
       },
       { quoted: m }
     )
