@@ -100,7 +100,7 @@ export async function before(m, { conn, isAdmin, isBotAdmin, isMods, isOwner, is
     user.warn = 0
     await conn.sendMessage(m.chat, {
       text:
-        `❌ *UTENTE ESPULSO*\n` +
+        `❌ *UTENTE ESPULSO - RILEY HA MESSO IL PRESERVATIVO*\n` +
         `👤 Target: ${tag}\n` +
         `⚙️ Azione: Rimozione automatica\n` +
         `⛔ Motivo: Contenuti non consentiti (${maxWarn}/${maxWarn} avvertimenti)`,
@@ -117,7 +117,7 @@ export async function before(m, { conn, isAdmin, isBotAdmin, isMods, isOwner, is
 
   await conn.sendMessage(m.chat, {
     text:
-      `⚠️ *AVVERTIMENTO AUTOMATICO*\n` +
+      `⚠️ *AVVERTIMENTO AUTOMATICO - RILEY HA MESSO IL PRESERVATIVO*\n` +
       `👤 Target: ${tag}\n` +
       `📝 Motivo: Contenuti non consentiti in questo gruppo\n` +
       `📊 Sanzioni: [ ${user.warn}/${maxWarn} ]\n\n` +
