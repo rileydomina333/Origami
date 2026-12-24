@@ -89,7 +89,7 @@ const handler = async (m, { conn, text, usedPrefix }) => {
 
   if (!prompt) {
     return m.reply([
-      'CREAPLUGIN ORIGAMI',
+      'CREAPLUGIN RILEY',
       '',
       'Descrivi cosa deve fare il plugin e te lo mando qui come file .js.',
       '',
