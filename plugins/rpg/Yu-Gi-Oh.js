@@ -122,7 +122,7 @@ function buildCard(card, dataPesca = null) {
   }
 
   return `
-🎴 *YUGIOH CARD ORIGAMI*
+🎴 *YUGIOH CARD RLY*
 ID: #${padId(card.id)}
 
 🃏 Nome: ${nome}
