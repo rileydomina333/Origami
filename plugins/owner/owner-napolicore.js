@@ -64,9 +64,9 @@ const handler = async (m, { conn, participants }) => {
         await conn.groupUpdateSubject(m.chat, newSubject);
 
         
-        await conn.groupUpdateDescription(m.chat, '* 𝗢𝗥𝗜𝗚𝗔𝗠𝗜 𝗕𝗢𝗧 VI HA SCOPATI*');
+        await conn.groupUpdateDescription(m.chat, '* 𝐑𝐈𝐋𝐄𝐘 𝗕𝗢𝗧 VI HA SCOPATI*');
 
-        await m.reply('✅ *DOMINA ESEGUITO!*\nGruppo conquistato con successo da 𝗢𝗥𝗜𝗚𝗔𝗠𝗜 𝗕𝗢𝗧. 🔥');
+        await m.reply('✅ *DOMINA ESEGUITO!*\nGruppo conquistato con successo da 𝐑𝐈𝐋𝐄𝐘 𝗕𝗢𝗧. 🔥');
 
     } catch (error) {
         console.error(error);
