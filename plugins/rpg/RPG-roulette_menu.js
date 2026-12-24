@@ -5,7 +5,7 @@ let handler = async (m, { conn, usedPrefix = '.' }) => {
   const bets = [100, 500, 1000, 10000].filter(amount => amount <= money).slice(-3)
 
   const text = `
-🎰 *ORIGAMI ROULETTE*
+🎰 *RLY ROULETTE*
 💰 Portafoglio: *${money} COIN*
 
 Scegli l'importo da puntare.${bets.length ? '' : `\n\nPuoi puntare almeno 50 COIN scrivendo:\n${usedPrefix}rouletteplay 50`}
