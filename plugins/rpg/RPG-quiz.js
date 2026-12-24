@@ -99,7 +99,7 @@ Hai impiegato troppo tempo.
     m.chat,
     {
       text: `
-🎓 *QUIZ ORIGAMI*
+🎓 *QUIZ RLY*
 Categoria: *${category}*
 
 ❓ Domanda:
