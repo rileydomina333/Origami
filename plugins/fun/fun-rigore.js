@@ -16,7 +16,7 @@ let handler = async (m, { conn, command }) => {
 
     return conn.sendMessage(m.chat, {
       text:
-`╭━━━〔 ⚽ *RIGORE ORIGAMI* 〕━━━┈
+`╭━━━〔 ⚽ *RIGORE RILEY* 〕━━━┈
 ┃ Scegli dove tirare:
 ┃━━━━━━━━━━━━━━━━━━
 ┃ 🟢 Sinistra
