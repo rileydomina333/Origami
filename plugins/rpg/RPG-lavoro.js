@@ -54,7 +54,7 @@ Puoi lavorare di nuovo tra *${time}*.
 
   // RISULTATO — 888
   let text = `
-💼 *LAVORO ORIGAMI*
+💼 *LAVORO RLY*
 ${evento}
 `.trim()
 
