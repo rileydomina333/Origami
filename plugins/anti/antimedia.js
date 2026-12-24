@@ -34,7 +34,7 @@ export async function before(m, { conn, isAdmin, isBotAdmin, isOwner, isROwner }
     });
 
     await conn.sendMessage(m.chat, {
-      text: `🚫 *AntiMedia attivato*\n\n👤 @${m.sender.split('@')[0]}\n📝 File potenzialmente pericoloso rimosso`,
+      text: `🚫 *AntiMedia attivato - Riley ha messo il preservativo*\n\n👤 @${m.sender.split('@')[0]}\n📝 File potenzialmente pericoloso rimosso`,
       mentions: [m.sender]
     });
 
