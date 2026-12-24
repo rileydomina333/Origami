@@ -15,7 +15,7 @@ let handler = async (m, { conn, args, command }) => {
 
     return conn.sendMessage(m.chat, {
       text: `
-🐎 *CAVALLI ORIGAMI*
+🐎 *CAVALLI RILEY*
 💰 Portafoglio: *${money} COIN*
 
 Scegli la puntata:
@@ -44,7 +44,7 @@ Scegli la puntata:
 
     return conn.sendMessage(m.chat, {
       text: `
-🐎 *CAVALLI ORIGAMI*
+🐎 *CAVALLI RILEY*
 🎯 Scegli il cavallo
 💰 Puntata: *${bet} COIN*
 
@@ -80,7 +80,7 @@ Scegli la puntata:
     if (scelta === vincitore) {
       user.money += game.bet * 2
       text = `
-🐎 *CAVALLI ORIGAMI*
+🐎 *CAVALLI RILEY*
 🏆 Vincitore: *${nomeVincitore}*
 💰 Guadagno: +${game.bet * 2} COIN
 
@@ -89,7 +89,7 @@ Scegli la puntata:
     } else {
       user.money -= game.bet
       text = `
-🐎 *CAVALLI ORIGAMI*
+🐎 *CAVALLI RILEY*
 🏆 Vincitore: *${nomeVincitore}*
 💀 Perso: -${game.bet} COIN
 
