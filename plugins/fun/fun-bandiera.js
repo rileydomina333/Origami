@@ -6,7 +6,7 @@ let handler = async (m, { conn, args, participants, isAdmin, isBotAdmin, usedPre
 
     let frasi = [
         `🏳️ *Indovina la bandiera*`,
-        `🌍 *Geografia Origami*`,
+        `🌍 *Geografia Rly*`,
         `🎯 *Riconosci la nazione*`,
         `🧠 *Test di geografia*`,
         `🏁 *Quiz bandiere origami*`,
