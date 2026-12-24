@@ -51,11 +51,11 @@ Usa ''.rimuoviig'' per rimuoverlo
       forwardedNewsletterMessageInfo: {
         newsletterJid: '',
         serverMessageId: '',
-        newsletterName: global.nomebot || ' 𝗢𝗥𝗜𝗚𝗔𝗠𝗜 𝗕𝗢𝗧'
+        newsletterName: global.nomebot || '*RILEY* 𝗕𝗢𝗧'
       },
       externalAdReply: {
         title: 'Instagram configurato ✅',
-        body: 'Vai al canale  𝗢𝗥𝗜𝗚𝗔𝗠𝗜 𝗕𝗢𝗧',
+        body: '*RILEY* 𝗕𝗢𝗧',
         mediaType: 1,
         thumbnail: thumb,
         renderLargerThumbnail: false,
