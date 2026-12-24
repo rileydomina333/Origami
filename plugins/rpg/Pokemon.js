@@ -89,7 +89,7 @@ function buildCard(poke,dataC=null){
   const dataRiga=dataC?`\n📅 Catturato il: ${dataC}`:""
 
   return `
-🎴 *POKÉDEX CARD ORIGAMI*
+🎴 *POKÉDEX CARD RILEY*
 🆔 #${padId(poke.id)} — *${poke.nameIT}*
 🔥 Tipo: ${tipoStr}
 ⭐ Rarità: ${rarita.stars} ${rarita.label}
