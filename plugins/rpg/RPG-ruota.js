@@ -40,7 +40,7 @@ let handler = async (m, { conn, command }) => {
     return conn.reply(
       m.chat,
       `
-🎡 *RUOTA DELLA FORTUNA ORIGAMI*
+🎡 *RUOTA DELLA FORTUNA RLY*
 
 La ruota ha *18 spicchi*:
 • 10 vincenti (max: 100.000 COIN)
@@ -130,7 +130,7 @@ Rispondi:
 
     for (let f of frames) {
       await new Promise(r => setTimeout(r, 3000))
-      await conn.reply(m.chat, f + "\nORIGAMI BOT", m)
+      await conn.reply(m.chat, f + "\nRILEY BOT", m)
     }
 
     let lista = Math.random() < 0.5 ? premi : perdite
