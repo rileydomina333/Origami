@@ -28,7 +28,7 @@ Menziona qualcuno da colpire.`
         m.chat,
         {
             text:
-`🔫 *AZIONE ORIGAMI*
+`🔫 *AZIONE RILEY*
 @${who.split('@')[0]} è stato colpito da @${m.sender.split('@')[0]}.
 Mira pessima, intento chiarissimo.`,
             mentions: [who, m.sender],
