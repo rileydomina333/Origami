@@ -112,7 +112,7 @@ Inserisci un modello reale.`
 📊 *Valutazione*
 ➜ ${voto}/10
 
->  𝗢𝗥𝗜𝗚𝗔𝗠𝗜 𝗕𝗢𝗧`
+>  *RILEY BOT*`
 
   m.reply(risposta.trim())
 }
