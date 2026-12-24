@@ -76,7 +76,7 @@ const handler = async (m, { conn, usedPrefix }) => {
   const ram = formatBytes(process.memoryUsage().rss)
 
   const caption = `
-╭━〔 ├┬┴ 𝐎𝐑𝐈𝐆𝐀𝐌𝐈 𝐏𝐈𝐍𝐆 ┬┴┤ 〕━╮
+╭━〔 ├┬┴ 𝐑𝐈𝐋𝐄𝐘 𝐏𝐈𝐍𝐆 ┬┴┤ 〕━╮
 ┃
 ┃  ◈ 𝗩𝗘𝗟𝗢𝗖𝗜𝗧𝗔̀ 𝗗𝗜 𝗥𝗜𝗦𝗣𝗢𝗦𝗧𝗔
 ┃  └─ ${toMathematicalAlphanumericSymbols(velocita)} ms
