@@ -46,7 +46,7 @@ let handler = async (m, { conn, text }) => {
   if (!puntata || puntata <= 0) {
     return conn.sendMessage(m.chat, {
       text: `
-🎳 *BOWLING ORIGAMI*
+🎳 *BOWLING RILEY*
 
 💼 Saldo: *${user.money || 0} COIN*
 
@@ -103,7 +103,7 @@ Scegli la puntata:
 
   await conn.sendMessage(m.chat, {
     text: `
-🎳 *BOWLING ORIGAMI*
+🎳 *BOWLING RILEY*
 
 Hai lanciato:
 
