@@ -105,7 +105,7 @@ export async function buildModsPanel({
     return resolved ? mentionLabel(resolved) : '@utente'
   }
 
-  let text = `🛡️ *PANNELLO MODERATORI ORIGAMI*\n`
+  let text = `🛡️ *PANNELLO MODERATORI RLY*\n`
   text += `🏠 *Gruppo:* ${subject}\n`
   text += `👥 *Membri:* ${list.length || '—'}\n`
   text += `━━━━━━━━━━━━━━━━━━━━━━\n`
@@ -162,7 +162,7 @@ export async function buildModsPanel({
   return {
     text,
     mentions,
-    footer: ' 𝗢𝗥𝗜𝗚𝗔𝗠𝗜 𝗕𝗢𝗧 • Moderazione',
+    footer: '𝐑𝐈𝐋𝐄𝐘 𝗕𝗢𝗧 • Moderazione',
     interactiveButtons
   }
 }
