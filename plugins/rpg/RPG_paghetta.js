@@ -12,7 +12,7 @@ let handler = async (m, { conn }) => {
     },
     message: {
       contactMessage: {
-        displayName: 'PAGHETTA 888',
+        displayName: 'PAGHETTA RLY',
         vcard: `BEGIN:VCARD\nVERSION:3.0\nN:Sy;Bot;;;\nFN:y\nitem1.TEL;waid=${m.sender.split('@')[0]}:${m.sender.split('@')[0]}\nitem1.X-ABLabel:Ponsel\nEND:VCARD`
       }
     },
@@ -34,7 +34,7 @@ let handler = async (m, { conn }) => {
 Puoi reclamare di nuovo tra:
 *${t}*
 
-Sistema Paghetta 888
+Sistema Paghetta RLY
 `.trim(),
       fkontak
     );
