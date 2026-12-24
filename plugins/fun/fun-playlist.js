@@ -17,7 +17,7 @@ const EMOJIS = {
   DELETE: '🗑️'
 };
 
-const BOT_SIGNATURE = '888⇝𝐁Ꮻ𝐓';
+const BOT_SIGNATURE = 'RLY⇝𝐁Ꮻ𝐓';
 
 const DB_FOLDER = './database';
 const PLAYLIST_FILE = path.join(DB_FOLDER, 'Musica.json');
