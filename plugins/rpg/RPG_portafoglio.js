@@ -176,7 +176,7 @@ const handler = async (m, { conn, args }) => {
       {
         image: imgBuffer,
         mimetype: 'image/jpeg',
-        caption: `💳 *${global?.nomebot || 'ORIGAMI.BOT'}* — @${who.split('@')[0]}\n💰 Totale: ${total.toLocaleString('it-IT')} COIN`,
+        caption: `💳 *${global?.nomebot || 'RILEY.BOT'}* — @${who.split('@')[0]}\n💰 Totale: ${total.toLocaleString('it-IT')} COIN`,
         mentions: [who]
       },
       { quoted: m }
