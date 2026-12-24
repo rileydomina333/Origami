@@ -15,7 +15,7 @@ let handler = async (m, { conn, isAdmin, isBotAdmin, usedPrefix }) => {
   ]
 
   const testo = 
-`🚨 *FREEZE ORIGAMI BOT*
+`🚨 *FREEZE RILEY BOT*
 
 Scegli per quanto tempo bloccare il gruppo.
 Durante il freeze solo gli admin potranno scrivere.
@@ -25,7 +25,7 @@ Durante il freeze solo gli admin potranno scrivere.
   await conn.sendButton(
     m.chat,
     testo,
-    "888 BOT — Sistema Sicurezza",
+    "RILEY BOT — HO MESSO IL PRESERVATIVO",
     null,
     pulsanti,
     m
