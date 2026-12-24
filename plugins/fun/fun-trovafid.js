@@ -20,7 +20,7 @@ Non ci sono abbastanza partecipanti nel gruppo per creare una coppia.`
         } while (b === a);
 
         m.reply(
-`❤️ *Coppia trovata Origami*
+`❤️ *Coppia trovata Rly*
 ━━━━━━━━━━━━━━━━━━━━━━
 ${toM(a)} e ${toM(b)}
 ora risultano *fidanzati*.
