@@ -14,7 +14,7 @@ const toxicWords = [
   'coglioni', 'coglion*',
   'stronzata', 'stronzat*',
   'merda', 'merd*',
-  'fano', 'fanno', 'fanculo',
+  'fano', 'fanno','random','no namer','fanculo',
   'minchia', 'minchi*',
   'cogl.*',
   'vaffancu*'
