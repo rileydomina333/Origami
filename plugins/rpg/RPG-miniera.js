@@ -14,7 +14,7 @@ let handler = async (m, { conn, args, command }) => {
 
     return conn.sendMessage(m.chat, {
       text: `
-💎 *MINIERA ORIGAMI*
+💎 *MINIERA RLY*
 💰 Portafoglio: *${money} COIN*
 
 Scegli la puntata:
@@ -132,7 +132,7 @@ function sendGrid(conn, m, sender) {
   let game = global.miniera[sender]
 
   let text = `
-💎 *MINIERA ORIGAMI*
+💎 *MINIERA RLY*
 💰 Puntata: *${game.bet} COIN*
 📈 Moltiplicatore: *x${game.multiplier.toFixed(2)}*
 
