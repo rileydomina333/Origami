@@ -598,7 +598,7 @@ const sendTable = async (conn, chat, game, { caption, buttons = null, quoted = n
 }
 
 const turnCaption = (game, jid) => [
-  '🃏 *BLACKJACK ORIGAMI*',
+  '🃏 *BLACKJACK RILEY*',
   `👤 @${jid.split('@')[0]} · Puntata: *${game.bet} COIN*`,
   '',
   `🂠 *BANCO:* ${cardLabel(game.dealerCards[0])} + 🂠 coperta`,
@@ -696,14 +696,14 @@ const finishRound = async (conn, chat, game, { bust = false, natural = false, ti
   games.delete(chat)
 
   const caption = [
-    '🃏 *BLACKJACK ORIGAMI* — Risultato',
+    '🃏 *BLACKJACK RILEY* — Risultato',
     `👤 @${game.player.split('@')[0]} · Puntata: *${game.bet} COIN*`,
     '',
     `🂠 *BANCO:* ${handLabel(game.dealerCards)} → *${dealerValue}*`,
     `🧑 *TU:* ${handLabel(game.playerCards)} → *${playerValue}*`,
     '',
     esito,
-    delta === 0 ? '💼 Saldo invariato' : `${delta > 0 ? '📈 +' : '📉 '}${delta} 888COIN`,
+    delta === 0 ? '💼 Saldo invariato' : `${delta > 0 ? '📈 +' : '📉 '}${delta} COIN`,
     `💼 Saldo: *${coins} COIN*`
   ].join('\n')
 
@@ -749,8 +749,8 @@ const startGame = async (conn, m, args = []) => {
   if (!Number.isFinite(bet) || bet <= 0) {
     return replyText(conn, m, `⚠️ Puntata non valida.\n👉 Uso: *.blackjack ${DEFAULT_BET}*`)
   }
-  if (bet < MIN_BET) return replyText(conn, m, `💸 Puntata minima: *${MIN_BET} 888COIN*`)
-  if (bet > MAX_BET) return replyText(conn, m, `💸 Puntata massima: *${MAX_BET} 888COIN*`)
+  if (bet < MIN_BET) return replyText(conn, m, `💸 Puntata minima: *${MIN_BET} COIN*`)
+  if (bet > MAX_BET) return replyText(conn, m, `💸 Puntata massima: *${MAX_BET} COIN*`)
 
   const user = ensureUser(m.sender)
   const coins = readCoins(user)
@@ -758,7 +758,7 @@ const startGame = async (conn, m, args = []) => {
     return replyText(
       conn,
       m,
-      `❌ Ti servono *${bet} 888COIN* ma nel wallet hai *${coins}*.\nRiduci la puntata o guadagna altri 888COIN.`
+      `❌ Ti servono *${bet} COIN* ma nel wallet hai *${coins}*.\nRiduci la puntata o guadagna altri 888COIN.`
     )
   }
 
