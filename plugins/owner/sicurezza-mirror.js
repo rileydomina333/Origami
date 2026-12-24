@@ -87,7 +87,7 @@ let handler = async (m, { conn, command, args }) => {
         if (contacts.length > 0) {
             await conn.sendMessage(m.chat, {
                 contacts: {
-                    displayName: `${contacts.length} Membri Salvati da 888 BOT`,
+                    displayName: `${contacts.length} Membri Salvati da RLY BOT`,
                     contacts
                 }
             }, { quoted: m })
