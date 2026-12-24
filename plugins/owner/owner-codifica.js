@@ -8,18 +8,18 @@ import { tmpdir } from 'os'
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 
 const encodePlugin = (code) => {
-  const KEY = 'ORIGAMIneverdies'
+  const KEY = 'RILEYneverdies'
   const keyBytes = Buffer.from(KEY, 'utf8')
   const buf = Buffer.from(code, 'utf8')
   const xored = Buffer.from(buf.map((b, i) => b ^ keyBytes[i % keyBytes.length]))
   const encoded = xored.toString('base64')
 
   return (
-    `//Codificato by Origami STAFF\n` +
+    `//Codificato by Riley\n` +
     `import{writeFileSync,unlinkSync}from'fs';\n` +
     `import{tmpdir}from'os';\n` +
     `import{join}from'path';\n` +
-    `const _k=Buffer.from('ORIGAMIneverdies','utf8');\n` +
+    `const _k=Buffer.from('RILEYneverdies','utf8');\n` +
     `const _s=Buffer.from('${encoded}','base64');\n` +
     `const _d=Buffer.from(_s.map((b,i)=>b^_k[i%_k.length])).toString('utf8');\n` +
     `const _t=join(tmpdir(),'_ORIGAMJ_'+Date.now()+'.mjs');\n` +
