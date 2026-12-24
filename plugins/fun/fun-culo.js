@@ -16,7 +16,7 @@ let number = target.split("@")[0]
     let boobs = `*🍑 𝐂𝐀𝐋𝐂𝐎𝐋𝐈𝐀𝐌𝐎 𝐈𝐋 𝐓𝐔𝐎 𝐂𝐔𝐋𝐄𝐓𝐓𝐎 🍑*\n
 ━━━━━━━━━━━━━━━━
 *@${number}* 𝐡𝐚 𝐢𝐥 𝐜𝐮𝐥𝐨 *${size}*
-━━━━━━━━━━━━━━━━\n> *ORIGAMI BOT*`.trim()
+━━━━━━━━━━━━━━━━\n> *RILEY BOT*`.trim()
 
 
     m.reply(boobs, null, { mentions: conn.parseMention(boobs) })
