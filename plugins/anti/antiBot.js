@@ -375,7 +375,7 @@ async function deleteMessages(conn, chat, sender, ids) {
 async function notifyGroup(conn, chat, sender, reason, kicked, warns) {
     const tag = `@${toNumber(sender)}`
     const text = kicked
-        ? `🤖 *AntiBot attivato*\n\n👤 Utente: ${tag}\n📝 Motivo: ${reason}\n⚡ Azione: utente *espulso* dal gruppo`
+        ? `🤖 *AntiBot attivato - RILEY HA MESSO IL PRESERVATIVO*\n\n👤 Utente: ${tag}\n📝 Motivo: ${reason}\n⚡ Azione: utente *espulso* dal gruppo`
         : `🤖 *AntiBot attivato*\n\n👤 Utente: ${tag}\n📝 Motivo: ${reason}\n⚠️ Avviso: ${warns}/${MAX_WARNS} — al prossimo avviso verrai espulso`
     await conn.sendMessage(chat, { text, mentions: [sender] })
 }
