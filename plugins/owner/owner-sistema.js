@@ -55,7 +55,7 @@ const handler = async (m, { conn }) => {
     const cpuInfo = getCpuUsage();
 
     const message =
-`🖥️ *System Status 888*
+`🖥️ *System Status Rly*
 Host: ${hostname}
 OS: ${platform}
 Arch: ${arch}
