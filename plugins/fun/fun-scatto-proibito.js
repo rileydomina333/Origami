@@ -323,7 +323,7 @@ async function sendBoard(conn, chat, g, extraText) {
 `📸 *LO SCATTO PROIBITO*
 ━━━━━━━━━━━━━━━━━━━━
 🔍 Rivelazione: ${g.step}/${CONFIG.MAX_REVEALS}
-💰 Piatto: ${g.pot} 888COIN (${bettors} giocatori)
+💰 Piatto: ${g.pot} COIN (${bettors} giocatori)
 🏆 Vincita ora: ~${winNow} COIN
 ━━━━━━━━━━━━━━━━━━━━`
 
@@ -408,7 +408,7 @@ Era: ${g.emoji} ${g.name}
 ⚡ Bonus velocità: +${bonus}
 🎉 Totale: +${total}
 
-Piatto finale: ${g.pot} 888COIN`,
+Piatto finale: ${g.pot} COIN`,
     mentions: [winnerJid]
   })
 
