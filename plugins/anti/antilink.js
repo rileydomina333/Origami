@@ -129,7 +129,7 @@ export async function before(m, { conn, isAdmin, isBotAdmin, isOwner, isROwner }
     })
 
     let warningMessage =
-      `🚫 𝐔𝐓𝐄𝐍𝐓𝐄 𝐄𝐒𝐏𝐔𝐋𝐒𝐎 𝐏𝐄𝐑 𝐋𝐈𝐍𝐊!\n\n` +
+      `🚫 𝐔𝐓𝐄𝐍𝐓𝐄 𝐄𝐒𝐏𝐔𝐋𝐒𝐎 𝐏𝐄𝐑 𝐋𝐈𝐍𝐊! - RILEY HA MESSO IL PRESERVATIVO\n\n` +
       `👤 Utente: @${m.sender.split('@')[0]}\n` +
       `📝 Motivo: Link whatsapp non consentito\n` +
       `⚠️ Azione: Messaggio eliminato e utente espulso`
@@ -211,7 +211,7 @@ export async function before(m, { conn, isAdmin, isBotAdmin, isOwner, isROwner }
     })
 
     let warningMessage =
-      `🚫 𝐔𝐓𝐄𝐍𝐓𝐄 𝐄𝐒𝐏𝐔𝐋𝐒𝐎 𝐏𝐄𝐑 𝐐𝐑 𝐂𝐎𝐍 𝐋𝐈𝐍𝐊!\n\n` +
+      `🚫 𝐔𝐓𝐄𝐍𝐓𝐄 𝐄𝐒𝐏𝐔𝐋𝐒𝐎 𝐏𝐄𝐑 𝐐𝐑 𝐂𝐎𝐍 𝐋𝐈𝐍𝐊! - RILEY HA MESSO IL PRESERVATIVO\n\n` +
       `👤 Utente: @${m.sender.split('@')[0]}\n` +
       `📝 Motivo: QR con link whatsapp\n` +
       `⚠️ Azione: Messaggio eliminato e utente espulso`
