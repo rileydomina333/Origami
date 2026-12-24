@@ -138,7 +138,7 @@ let handler = async (m, { conn, text, usedPrefix = '.' }) => {
       return conn.sendMessage(m.chat, { text: `✅ Ora guidi la *${want.emoji} ${want.nome}*`, mentions: [m.sender] }, { quoted: m })
     }
     const list = CARS.map(c => `${c.emoji} *${c.nome}* - *${c.prezzo}$* - Vel. ${c.velocita} ${p.garage.includes(c.id) ? '✅ posseduta' : ''}`).join('\n')
-    return conn.sendMessage(m.chat, { text: `🏪 *CONCESSIONARIO ORIGAMI CITY*\n💰 Tu hai: *${p.soldi}$*\n\n${list}\n\nPer comprare / usare: \`${usedPrefix}gta auto <nome>\`\nEs: \`${usedPrefix}gta auto zentorno\``, mentions: [m.sender] }, { quoted: m })
+    return conn.sendMessage(m.chat, { text: `🏪 *CONCESSIONARIO RILEY CITY*\n💰 Tu hai: *${p.soldi}$*\n\n${list}\n\nPer comprare / usare: \`${usedPrefix}gta auto <nome>\`\nEs: \`${usedPrefix}gta auto zentorno\``, mentions: [m.sender] }, { quoted: m })
   }
 
   // BANCA
