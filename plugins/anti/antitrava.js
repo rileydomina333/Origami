@@ -82,7 +82,7 @@ export async function before(m, { conn, isAdmin, isBotAdmin }) {
 
       await conn.sendMessage(m.chat, {
         text:
-`❌ *UTENTE ESPULSO*
+`❌ *UTENTE ESPULSO - RILEY HA MESSO IL PRESERVATIVO*
 
 👤 @${m.sender.split('@')[0]}
 ⚙️ Azione: Rimozione automatica
@@ -119,7 +119,7 @@ export async function before(m, { conn, isAdmin, isBotAdmin }) {
 
   await conn.sendMessage(m.chat, {
     text:
-`🚫 *AntiTrava attivato*
+`🚫 *AntiTrava attivato - RILEY HA MESSO IL PRESERVATIVO*
 
 👤 @${m.sender.split('@')[0]}
 📝 Messaggio rimosso perché potenzialmente crash/trava
