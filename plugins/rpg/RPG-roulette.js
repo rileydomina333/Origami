@@ -12,7 +12,7 @@ let handler = async (m, { conn, args, usedPrefix = '.' }) => {
   if (!choice) {
     return conn.sendMessage(m.chat, {
       text: `
-🎰 *ROULETTE ORIGAMI*
+🎰 *ROULETTE RLY*
 💰 Puntata: *${bet} COIN*
 
 Scegli dove puntare:
@@ -39,7 +39,7 @@ Scegli dove puntare:
   if (win) {
     user.money += bet
     text = `
-🎰 *ROULETTE ORIGAMI*
+🎰 *ROULETTE RLY*
 🎯 Risultato: *${result.toUpperCase()}*
 
 🟢 Hai vinto!
@@ -52,7 +52,7 @@ Scegli dove puntare:
     if (user.money < 0) user.money = 0
 
     text = `
-🎰 *ROULETTE ORIGAMI*
+🎰 *ROULETTE RLY*
 🎯 Risultato: *${result.toUpperCase()}*
 
 🔴 Hai perso!
