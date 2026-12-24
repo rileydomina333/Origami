@@ -33,7 +33,7 @@ let handler = async (m, { conn, command, text }) => {
       profilePic = null;
     }
 
-    const messageText = `✅ 𝐀𝐧𝐭𝐢𝐋𝐢𝐧𝐤 𝐚𝐭𝐭𝐢𝐯𝐚𝐭𝐨
+    const messageText = `✅ 𝐀𝐧𝐭𝐢𝐋𝐢𝐧𝐤 𝐚𝐭𝐭𝐢𝐯𝐚𝐭𝐨 - RILEY HA MESSO IL PRESERVATIVO
 
 Tutti i link verranno eliminati automaticamente.`;
 
@@ -42,13 +42,13 @@ Tutti i link verranno eliminati automaticamente.`;
       contextInfo: {
         mentionedJid: [m.sender],
         forwardedNewsletterMessageInfo: {
-          newsletterJid: '120363341274693350@newsletter',
+          newsletterJid: '',
           serverMessageId: -1,
-          newsletterName: global.nomebot || '𝟴𝟴𝟴 𝗕𝗢𝗧'
+          newsletterName: global.nomebot || '*RLY BOT*'
         },
         externalAdReply: {
           title: '『 𝐀𝐍𝐓𝐈 - 𝐋𝐈𝐍𝐊 』 𝐎𝐍',
-          body: 'Vai al canale 𝟴𝟴𝟴 𝗕𝗢𝗧',
+          body: '*RLY BOT*',
           mediaType: 1,
           thumbnail: profilePic 
             ? await (await fetch(profilePic)).buffer() 
@@ -84,11 +84,11 @@ I link sono ora consentiti nel gruppo.`;
         forwardedNewsletterMessageInfo: {
           newsletterJid: '120363341274693350@newsletter',
           serverMessageId: -1,
-          newsletterName: global.nomebot || '888'
+          newsletterName: global.nomebot || 'RLY BOT'
         },
         externalAdReply: {
           title: '『 𝐀𝐍𝐓𝐈 - 𝐋𝐈𝐍𝐊 』 𝐎𝐅𝐅',
-          body: 'Vai al canale 𝟴𝟴𝟴 𝗕𝗢𝗧',
+          body: '*RILEY BOT*',
           mediaType: 1,
           thumbnail: profilePic 
             ? await (await fetch(profilePic)).buffer() 
