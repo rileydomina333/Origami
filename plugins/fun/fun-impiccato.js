@@ -63,7 +63,7 @@ Devi prima terminare quella attuale.`
 
   await conn.sendMessage(chatId, {
     text:
-`🎮 *Impiccato Origami*
+`🎮 *Impiccato RileyBot*
 ━━━━━━━━━━━━━━━━━━
 ${ascii(0)}
 Parola da indovinare:
