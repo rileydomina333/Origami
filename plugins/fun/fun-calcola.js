@@ -1,7 +1,7 @@
 let handler = async (m, { text }) => {
 
   if (!text) {
-    return m.reply(`🧠 *CALCOLATRICE ORIGAMI*
+    return m.reply(`🧠 *CALCOLATRICE RILEY*
 
 Scrivi un'operazione da calcolare.
 
