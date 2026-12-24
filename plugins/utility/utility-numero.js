@@ -8,7 +8,7 @@ const handler = async (m, { conn, text, usedPrefix }) => {
 
   if (!raw) {
     return m.reply(
-`📱 *NUMERO 888*
+`📱 *NUMERO RLY*
 
 Analizza numeri di telefono.
 
