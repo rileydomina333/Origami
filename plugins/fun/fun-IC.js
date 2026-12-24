@@ -136,7 +136,7 @@ let handler = async (m, { conn, command }) => {
 🎤 Artista: *${song.artist}*
 🎵 Ascolta 30 secondi e rispondi con il titolo esatto.
 ⏱ Tempo: *30 secondi*
-💶 Premio: *${prize} 888COIN*`
+💶 Premio: *${prize} COIN*`
 
   await conn.sendMessage(chat, { text: intro }, { quoted: m })
 
@@ -197,7 +197,7 @@ handler.before = async function (m, { conn }) {
 🎉 Complimenti @${user.split('@')[0]}
 🎤 Canzone: *${game.title}*
 🎵 Artista: *${game.artist}*
-💶 Guadagni: *${game.prize} 888COIN*`
+💶 Guadagni: *${game.prize} COIN*`
 
   return conn.sendMessage(chat, { text: response, mentions: [user] }, { quoted: m })
 }
