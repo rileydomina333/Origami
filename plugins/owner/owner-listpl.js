@@ -30,7 +30,7 @@ let handler = async (m, { conn, usedPrefix, text, __dirname }) => {
     key: { participants: "0@s.whatsapp.net", fromMe: false, id: "ORIGAMIListPlugins" },
     message: {
       locationMessage: {
-        name: "🇰 SISTEMA ORIGAMI",
+        name: "🇰 SISTEMA RLY",
         jpegThumbnail: await (await fetch("https://qu.ax/JKCXP.jpg")).buffer()
       }
     },
@@ -67,11 +67,11 @@ let handler = async (m, { conn, usedPrefix, text, __dirname }) => {
     }]
   });
 
-  const buttonParamsJson = JSON.stringify({ title: "🇰 PLUGIN MANAGER ORIGAMI", sections });
+  const buttonParamsJson = JSON.stringify({ title: "🇰 PLUGIN MANAGER RLY", sections });
 
   await conn.sendMessage(m.chat, {
-    text: "🇰 *PLUGIN MANAGER ORIGAMI*\n\n📊 " + folders.length + " cartelle • " + Object.keys(allPlugins).length + " plugin totali\n\nSeleziona una cartella dal menu:",
-    footer: "ORIGAMI Bot • Gestione Plugins",
+    text: "🇰 *PLUGIN MANAGER RLY*\n\n📊 " + folders.length + " cartelle • " + Object.keys(allPlugins).length + " plugin totali\n\nSeleziona una cartella dal menu:",
+    footer: "RLY Bot • Gestione Plugins",
     headerType: 1,
     interactiveButtons: [{ name: "single_select", buttonParamsJson }]
   }, { quoted: fake });
@@ -101,7 +101,7 @@ async function showFilteredList(m, conn, usedPrefix, filter, filterLower, entrie
     key: { participants: "0@s.whatsapp.net", fromMe: false, id: "ORIGAMIListPluginsFiltered" },
     message: {
       locationMessage: {
-        name: "🇰 SISTEMA ORIGAMI",
+        name: "🇰 SISTEMA RLY",
         jpegThumbnail: await (await fetch("https://qu.ax/JKCXP.jpg")).buffer()
       }
     },
