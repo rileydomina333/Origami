@@ -27,7 +27,7 @@ let handler = async (m, { conn, usedPrefix, text, __dirname }) => {
   }
 
   const fake = {
-    key: { participants: "0@s.whatsapp.net", fromMe: false, id: "ORIGAMIListPlugins" },
+    key: { participants: "0@s.whatsapp.net", fromMe: false, id: "RILEYListPlugins" },
     message: {
       locationMessage: {
         name: "🇰 SISTEMA RLY",
@@ -98,7 +98,7 @@ function getPluginsInFolder(folderPath) {
 
 async function showFilteredList(m, conn, usedPrefix, filter, filterLower, entries) {
   const fake = {
-    key: { participants: "0@s.whatsapp.net", fromMe: false, id: "ORIGAMIListPluginsFiltered" },
+    key: { participants: "0@s.whatsapp.net", fromMe: false, id: "RILEYListPluginsFiltered" },
     message: {
       locationMessage: {
         name: "🇰 SISTEMA RLY",
