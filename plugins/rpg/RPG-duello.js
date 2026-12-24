@@ -32,7 +32,7 @@ const handler = async (m, { conn, args }) => {
   // ───────────────────────────────
   await conn.sendMessage(m.chat, {
     text: `
-⚔️ *DUELLO ORIGAMI IN ARRIVO*
+⚔️ *DUELLO RILEY IN ARRIVO*
 
 👤 @${sender.split('@')[0]}
    ⚔️ VS ⚔️
