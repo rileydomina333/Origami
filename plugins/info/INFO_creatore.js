@@ -1,16 +1,14 @@
 let handler = async (m, { conn }) => {
 let proprietario = `
-╭─「 *PROPRIETARIO ORIGAMI* 」─
+╭─「 *PROPRIETARIO RLY BOY* 」─
 │
 │ 👑 *Nome:* Riley
-│ 📞 *Numero:* +39 379 372 4922
+│ 📞 *Numero:* +52 81 8499 6530
 │ 📸 *Instagram:* https://instagram.com/susbicaz
-│ 💻 *GitHub:* https://github.com/Rileydomina333
-│
-│ 🤖 *Bot:* ORIGAMI
+│ 🤖 *Bot:* RLY RILEY BOT
 │ ✨ *_Creato con affetto da riley_*
 │
-╰─────────────────
+╰────────────────────────
 `.trim()
 
 await conn.sendMessage(m.chat, { text: proprietario }, { quoted: m })
