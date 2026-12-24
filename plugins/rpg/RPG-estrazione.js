@@ -28,7 +28,7 @@ let handler = async (m, { conn, args, command }) => {
 
     await conn.sendMessage(m.chat, {
       text: `
-🎯 *ESTRAZIONE ORIGAMI LIVE*
+🎯 *ESTRAZIONE RILEY LIVE*
 
 💰 Portafoglio: *${money} COIN*
 ⏳ Tempo: *60 secondi*
@@ -80,7 +80,7 @@ Che tristezza 😐
       let pool = list.reduce((acc, [_, v]) => acc + v.bet, 0)
 
       let text = `
-🎯 *RISULTATO ESTRAZIONE ORIGAMI*
+🎯 *RISULTATO ESTRAZIONE RILEY*
 
 🎲 Numeri usciti:
 ➤ ${winNumbers.join(" • ")}
