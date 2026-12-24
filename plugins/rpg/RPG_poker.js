@@ -56,7 +56,7 @@ let handler = async (m, { conn, text }) => {
   if (!puntata || puntata <= 0) {
     return conn.sendMessage(m.chat, {
       text: `
-♠️ *POKER ORIGAMI*
+♠️ *POKER RILEY*
 
 🎴 Poker a 5 carte  
 Vinci in base alla mano!
@@ -107,7 +107,7 @@ Vinci in base alla mano!
 
   await conn.sendMessage(m.chat, {
     text: `
-♠️ *POKER ORIGAMI*
+♠️ *POKER RILEY*
 
 🎴 Le tue carte:
 ${carteStr}
