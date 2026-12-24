@@ -13,7 +13,7 @@ let handler = async (m, { conn, text }) => {
     
     if (!text) {
       let name = conn.getName(m.sender)
-      text = `${name}|𝟴𝟴𝟴 𝗕𝗢𝗧`
+      text = `${name}|𝐑𝐋𝐘 𝗕𝗢𝗧`
     }
     
     
