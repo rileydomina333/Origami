@@ -130,7 +130,7 @@ const handler = async (m, { conn, args }) => {
 
   await conn.sendMessage(m.chat, {
     text: `
-🏆 *DUELLO ORIGAMI TERMINATO*
+🏆 *DUELLO RILEY TERMINATO*
 
 🥇 Vincitore:
 ➤ @${winner.split('@')[0]}
