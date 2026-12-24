@@ -64,7 +64,7 @@ const inviaStaff = async (conn, chat, staffData, quoted) => {
     return conn.sendMessage(chat, { text: '❌ Nessun membro dello staff trovato.' }, { quoted })
   }
 
-  const testo = `⚡ *TEAM 888*\n\n${
+  const testo = `⚡ *TEAM RLY*\n\n${
     staffData.map(formattaMembro).join('\n\n━━━━━━━━━━━━━━━━━━\n\n')
   }`
 
@@ -94,7 +94,7 @@ const handler = async (m, { conn, usedPrefix, text }) => {
     imageBuffer = await (await fetch('https://telegra.ph/file/22b3e3d2a7b9f346e21b3.png')).buffer()
   }
 
-  const botName = global.db?.data?.nomedelbot || global.nomebot || '🤖 888 BOT'
+  const botName = global.db?.data?.nomedelbot || global.nomebot || '🤖 RLY BOT'
   const botVersion = global.versione || global.db?.data?.version || '1.3'
 
   const menuText = `
