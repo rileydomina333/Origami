@@ -23,7 +23,7 @@ let handler = async (m, { conn, command, args, isOwner, isAdmin, isROwner }) => 
     },
     message: {
       locationMessage: {
-        name: '⚙️ ORIGAMI BOT • Gestione Funzioni',
+        name: '⚙️ RILEY BOT • Gestione Funzioni',
         jpegThumbnail: imgBuffer
       }
     },
