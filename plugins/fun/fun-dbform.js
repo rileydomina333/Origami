@@ -89,7 +89,7 @@ let handler = async (m, { conn, text }) => {
       `👤 Guerriero: @${userId}\n` +
       `🪐 Forma: ${chosen}\n` +
       `🕒 Tempo: ${timeTaken}s\n\n` +
-      `[ORIGAMI-BOT]`
+      `[RILEY-BOT]`
 
     try {
       await conn.sendMessage(m.chat, {
