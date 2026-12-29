@@ -16,6 +16,6 @@ await conn.sendMessage(m.chat, { text: proprietario }, { quoted: m })
 
 handler.help = ['proprietario', 'creatore']
 handler.tags = ['info']
-handler.command = /^(proprietario|creatore|owner|creator)$/i
+handler.command = /^(proprietario|creatore|creator)$/i
 
 export default handler
